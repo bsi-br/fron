@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/solid-router";
 
-const PRIVACY_EMAIL = "privacy@bsiautomacao.com.br";
+const PRIVACY_EMAIL = "bsisistemaautomacao@gmail.com";
 
 function PrivacyEmail() {
   return <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>;
@@ -10,21 +10,20 @@ export function PrivacyPolicy() {
   return (
     <>
       <p>
-        Esta Política de Privacidade descreve como a Synthetify Labs sp. z o.o., uma sociedade de responsabilidade
-        limitada constituída segundo as leis da Polônia, com sede registrada em Trzebunia 513, 32-438 Trzebunia,
-        Polônia, registrada no Registro Judicial Nacional da Polônia (KRS) sob o número 0000895882, Número de
-        Identificação Fiscal (NIP) 6812085952 ("BsiBot", "nós" ou "nosso"), trata dados pessoais em conexão com os
-        Serviços.
+        Esta Política de Privacidade descreve como a BSI Becker Sistemas de Informática, inscrita no CNPJ sob o número
+        43.685.169/0001-35, com endereço na Rua Sete de Setembro, sala 102, Centro, Venâncio Aires/RS, CEP 95800-000,
+        Brasil ("FronBot", "nós" ou "nosso"), trata dados pessoais em conexão com os Serviços, observada a Lei Geral de
+        Proteção de Dados Pessoais (Lei nº 13.709/2018, LGPD).
       </p>
       <p>
-        O BsiBot é operado a partir da Polônia e está disponível para usuários no mundo todo. Ele fornece uma plataforma
-        que permite aos usuários criar e gerenciar agentes de IA, atribuir tarefas a eles e colaborar com eles em uma
-        ampla variedade de atividades, incluindo pesquisa, criação de conteúdo, desenvolvimento de software,
+        O FronBot é operado a partir da Polônia e está disponível para usuários no mundo todo. Ele fornece uma
+        plataforma que permite aos usuários criar e gerenciar agentes de IA, atribuir tarefas a eles e colaborar com
+        eles em uma ampla variedade de atividades, incluindo pesquisa, criação de conteúdo, desenvolvimento de software,
         gerenciamento de projetos e automação de fluxos de trabalho. Os usuários podem organizar agentes em equipes,
         permitindo que eles se comuniquem, compartilhem informações e trabalhem juntos em tarefas complexas.
       </p>
       <p>
-        Esta Política de Privacidade se aplica ao site do BsiBot em{" "}
+        Esta Política de Privacidade se aplica ao site do FronBot em{" "}
         <a href="https://bot.bsiautomacao.com.br">https://bot.bsiautomacao.com.br</a>, aos seus aplicativos e aos
         serviços relacionados (em conjunto, os "Serviços").
       </p>
@@ -40,7 +39,7 @@ export function PrivacyPolicy() {
 
       <h2>Sobre os Nossos Serviços</h2>
       <p>
-        O BsiBot fornece uma plataforma com código-fonte disponível que permite aos usuários criar, personalizar e
+        O FronBot fornece uma plataforma com código-fonte disponível que permite aos usuários criar, personalizar e
         gerenciar agentes de IA para auxiliar em diversas tarefas, incluindo pesquisa, criação de conteúdo,
         desenvolvimento de software, gerenciamento de projetos e automação de fluxos de trabalho. Os usuários podem
         atribuir funções específicas aos agentes, organizá-los em equipes colaborativas e automatizar atividades
@@ -50,42 +49,42 @@ export function PrivacyPolicy() {
         A plataforma oferece suporte a integrações com provedores de IA terceiros e aplicativos externos, bem como a um
         marketplace onde os usuários podem descobrir, instalar e compartilhar agentes, plugins e habilidades. Os
         usuários podem acessar seus agentes por meio de dispositivos compatíveis, colaborar com outros usuários e
-        escolher entre executar o BsiBot em seus próprios computadores ou usar servidores hospedados opcionais.
+        escolher entre executar o FronBot em seus próprios computadores ou usar servidores hospedados opcionais.
       </p>
       <p>
-        O BsiBot segue uma abordagem local-first, segundo a qual conversas, arquivos, espaços de trabalho de agentes e
+        O FronBot segue uma abordagem local-first, segundo a qual conversas, arquivos, espaços de trabalho de agentes e
         conteúdos relacionados são armazenados no computador ou servidor que executa o aplicativo. Determinados recursos
-        exigem o tratamento de dados pessoais por meio da infraestrutura do BsiBot ou de serviços de terceiros, conforme
-        descrito nesta Política de Privacidade.
+        exigem o tratamento de dados pessoais por meio da infraestrutura do FronBot ou de serviços de terceiros,
+        conforme descrito nesta Política de Privacidade.
       </p>
 
       <h2>Papéis e Responsabilidades</h2>
       <p>
-        Dependendo da natureza dos dados pessoais tratados por meio dos Serviços, o BsiBot pode atuar como controlador
+        Dependendo da natureza dos dados pessoais tratados por meio dos Serviços, o FronBot pode atuar como controlador
         ou como operador de dados, conforme definido no Regulamento Geral sobre a Proteção de Dados (GDPR).
       </p>
       <ul>
         <li>
-          <strong>BsiBot como Operador de Dados</strong> – o BsiBot atua como Operador de Dados quando trata dados
+          <strong>FronBot como Operador de Dados</strong> – o FronBot atua como Operador de Dados quando trata dados
           pessoais em nome de clientes que atuam como Controladores de Dados, especialmente em conexão com os serviços
-          de servidores hospedados. Nesses casos, o BsiBot trata os dados pessoais de acordo com as instruções
+          de servidores hospedados. Nesses casos, o FronBot trata os dados pessoais de acordo com as instruções
           documentadas do cliente e com as leis de proteção de dados aplicáveis.
         </li>
         <li>
-          <strong>BsiBot como Controlador de Dados</strong> – o BsiBot atua como Controlador de Dados quando determina
+          <strong>FronBot como Controlador de Dados</strong> – o FronBot atua como Controlador de Dados quando determina
           as finalidades e os meios do tratamento de dados pessoais em conexão com a operação e a prestação dos
           Serviços. Isso inclui o gerenciamento de contas de usuário, autenticação, assinaturas, pagamentos, suporte ao
           cliente, segurança da plataforma e análise do serviço.
         </li>
       </ul>
       <p>
-        Quando os usuários operam o BsiBot em seus próprios dispositivos ou em servidores gerenciados de forma
+        Quando os usuários operam o FronBot em seus próprios dispositivos ou em servidores gerenciados de forma
         independente, suas conversas, seus arquivos e os dados de seus espaços de trabalho permanecem no ambiente
-        escolhido por eles. O BsiBot não atua como Operador de Dados apenas por fornecer o software usado para tratar
+        escolhido por eles. O FronBot não atua como Operador de Dados apenas por fornecer o software usado para tratar
         esses dados.
       </p>
       <p>
-        Quando exigido pelo Artigo 28 do GDPR, o BsiBot celebra com os clientes um{" "}
+        Quando exigido pelo Artigo 28 do GDPR, o FronBot celebra com os clientes um{" "}
         <Link to="/dpa">Acordo de Tratamento de Dados (DPA)</Link> que rege o tratamento de dados pessoais em nome
         deles. Quaisquer transferências internacionais realizadas nessa qualidade estão sujeitas aos requisitos
         contratuais aplicáveis e a salvaguardas adequadas de proteção de dados.
@@ -93,7 +92,7 @@ export function PrivacyPolicy() {
 
       <h2>Dados que Coletamos</h2>
       <p>
-        O BsiBot trata diferentes categorias de dados pessoais, dependendo de como os usuários acessam os Serviços e
+        O FronBot trata diferentes categorias de dados pessoais, dependendo de como os usuários acessam os Serviços e
         interagem com eles. Algumas informações são fornecidas diretamente pelos usuários, enquanto outras são geradas
         automaticamente por meio do gerenciamento de contas, da operação da plataforma, da análise e dos serviços
         conectados.
@@ -101,7 +100,7 @@ export function PrivacyPolicy() {
 
       <h3>Informações que coletamos automaticamente</h3>
       <p>
-        Quando os usuários acessam os Serviços ou interagem com eles, o BsiBot pode tratar as seguintes informações:
+        Quando os usuários acessam os Serviços ou interagem com eles, o FronBot pode tratar as seguintes informações:
       </p>
       <ul>
         <li>
@@ -122,7 +121,7 @@ export function PrivacyPolicy() {
         <li>
           <strong>Informações de análise e atribuição do site</strong> – páginas públicas visitadas, interações
           selecionadas, eventos de download, parâmetros de campanha, domínios de referência e informações sobre como os
-          usuários descobrem o site do BsiBot e interagem com ele.
+          usuários descobrem o site do FronBot e interagem com ele.
         </li>
         <li>
           <strong>Informações de segurança</strong> – endereços IP e outras informações de rede tratadas quando
@@ -131,15 +130,16 @@ export function PrivacyPolicy() {
         </li>
       </ul>
       <p>
-        O BsiBot usa serviços de análise para coletar dados de uso do produto das versões de produção do seu site e dos
+        O FronBot usa serviços de análise para coletar dados de uso do produto das versões de produção do seu site e dos
         seus aplicativos.
       </p>
       <p>
         Os eventos de análise contêm metadados operacionais, incluindo uso de recursos, tipos de evento, identificadores
         de provedor e de modelo, informações de tempo, métricas de desempenho e versões do aplicativo. Quando um usuário
-        faz login, o ID da sua conta BsiBot e o seu endereço de e-mail são tratados para fins de análise, permitindo que
-        determinadas atividades sejam associadas à sua conta. Informações adicionais sobre o dispositivo, o navegador, o
-        sistema operacional, a rede e a localização geográfica aproximada do usuário também podem ser inferidas.
+        faz login, o ID da sua conta FronBot e o seu endereço de e-mail são tratados para fins de análise, permitindo
+        que determinadas atividades sejam associadas à sua conta. Informações adicionais sobre o dispositivo, o
+        navegador, o sistema operacional, a rede e a localização geográfica aproximada do usuário também podem ser
+        inferidas.
       </p>
       <p>
         Os eventos de análise de produto não contêm conteúdo de conversas, prompts, respostas geradas por IA, conteúdo
@@ -158,11 +158,11 @@ export function PrivacyPolicy() {
       </p>
 
       <h3>Informações que Você Fornece</h3>
-      <p>O BsiBot pode coletar e tratar dados pessoais fornecidos diretamente pelos usuários, incluindo:</p>
+      <p>O FronBot pode coletar e tratar dados pessoais fornecidos diretamente pelos usuários, incluindo:</p>
       <ul>
         <li>
           <strong>Informações da conta</strong> – endereço de e-mail, nome de exibição, foto de perfil opcional e outras
-          informações necessárias para criar e gerenciar uma conta BsiBot.
+          informações necessárias para criar e gerenciar uma conta FronBot.
         </li>
         <li>
           <strong>Informações de autenticação</strong> – informações necessárias para verificar a identidade, incluindo
@@ -179,7 +179,7 @@ export function PrivacyPolicy() {
         </li>
         <li>
           <strong>Informações de suporte e comunicação</strong> – informações fornecidas voluntariamente ao entrar em
-          contato com o BsiBot, solicitar assistência, relatar um problema ou comunicar-se conosco.
+          contato com o FronBot, solicitar assistência, relatar um problema ou comunicar-se conosco.
         </li>
         <li>
           <strong>Informações do marketplace e compartilhadas publicamente</strong> – modelos de agentes, descrições,
@@ -188,7 +188,7 @@ export function PrivacyPolicy() {
         </li>
       </ul>
       <p>
-        As transações de pagamento são processadas pela Stripe. O BsiBot não coleta nem armazena números completos de
+        As transações de pagamento são processadas pela Stripe. O FronBot não coleta nem armazena números completos de
         cartões de pagamento inseridos nas páginas de pagamento da Stripe.
       </p>
       <p>
@@ -214,8 +214,8 @@ export function PrivacyPolicy() {
         <li>qualquer outro conteúdo tratado por agentes de IA ou funcionalidades relacionadas.</li>
       </ul>
       <p>
-        Os Dados do Cliente são armazenados no computador ou servidor que executa o BsiBot e não são armazenados no
-        banco de dados central de contas do BsiBot.
+        Os Dados do Cliente são armazenados no computador ou servidor que executa o FronBot e não são armazenados no
+        banco de dados central de contas do FronBot.
       </p>
       <p>
         Quando os usuários operam seus próprios computadores ou servidores, eles mantêm o controle sobre o ambiente de
@@ -227,15 +227,15 @@ export function PrivacyPolicy() {
         terceiros, aplicativos conectados ou outros serviços externos para executar tarefas solicitadas pelos usuários.
       </p>
       <p>
-        O BsiBot não exige que os Dados do Cliente contenham qualquer tipo específico de informação, e os usuários são
+        O FronBot não exige que os Dados do Cliente contenham qualquer tipo específico de informação, e os usuários são
         os únicos responsáveis pelo conteúdo que escolhem disponibilizar por meio dos Serviços e por garantir que tenham
         os direitos e a base legal necessários para fazê-lo.
       </p>
 
       <h3>Informações Obtidas de Terceiros</h3>
       <p>
-        O BsiBot pode tratar dados pessoais obtidos de serviços de terceiros quando os usuários habilitam integrações ou
-        autorizam agentes de IA a acessar aplicativos e plataformas externos.
+        O FronBot pode tratar dados pessoais obtidos de serviços de terceiros quando os usuários habilitam integrações
+        ou autorizam agentes de IA a acessar aplicativos e plataformas externos.
       </p>
       <p>
         Dependendo do serviço conectado e da funcionalidade usada, essas informações podem incluir identificadores de
@@ -245,22 +245,22 @@ export function PrivacyPolicy() {
       <p>
         Por exemplo, integrações com plataformas de comunicação como Slack, Discord e Telegram podem envolver o
         tratamento de mensagens, anexos e informações relativas a pessoas que participam de conversas ou espaços de
-        trabalho conectados. Essas pessoas não são necessariamente usuários registrados do BsiBot.
+        trabalho conectados. Essas pessoas não são necessariamente usuários registrados do FronBot.
       </p>
       <p>
         As informações obtidas por meio de integrações externas são tratadas para fornecer as funcionalidades
         solicitadas pelos usuários e geralmente são armazenadas no computador ou servidor que opera o respectivo
-        ambiente BsiBot.
+        ambiente FronBot.
       </p>
       <p>
-        Quando o BsiBot trata essas informações em nome de um cliente que atua como Controlador de Dados, o cliente é
+        Quando o FronBot trata essas informações em nome de um cliente que atua como Controlador de Dados, o cliente é
         responsável por garantir que o tratamento tenha uma base legal adequada e que as obrigações de informação
-        aplicáveis em relação às pessoas envolvidas sejam cumpridas. O BsiBot auxilia os clientes no cumprimento de suas
-        obrigações quando exigido por lei ou por disposições contratuais.
+        aplicáveis em relação às pessoas envolvidas sejam cumpridas. O FronBot auxilia os clientes no cumprimento de
+        suas obrigações quando exigido por lei ou por disposições contratuais.
       </p>
 
       <h2>Como Usamos as Informações</h2>
-      <p>O BsiBot trata dados pessoais para as seguintes finalidades:</p>
+      <p>O FronBot trata dados pessoais para as seguintes finalidades:</p>
       <ul>
         <li>fornecer, operar, manter e proteger os Serviços;</li>
         <li>criar, autenticar e gerenciar contas de usuário;</li>
@@ -284,19 +284,20 @@ export function PrivacyPolicy() {
         </li>
         <li>
           cumprir obrigações legais aplicáveis, resolver disputas, fazer cumprir acordos e proteger os direitos e
-          interesses legítimos do BsiBot, de seus usuários e de terceiros.
+          interesses legítimos do FronBot, de seus usuários e de terceiros.
         </li>
       </ul>
       <p>
-        Quando o BsiBot trata Dados do Cliente em nome de um cliente que atua como Controlador de Dados, esse tratamento
-        é limitado às finalidades especificadas nas disposições contratuais aplicáveis e nas instruções documentadas.
+        Quando o FronBot trata Dados do Cliente em nome de um cliente que atua como Controlador de Dados, esse
+        tratamento é limitado às finalidades especificadas nas disposições contratuais aplicáveis e nas instruções
+        documentadas.
       </p>
 
       <h2>Base Legal para o Tratamento</h2>
       <p>
         Quando se aplicam o Regulamento Geral sobre a Proteção de Dados (GDPR) ou outras leis de proteção de dados
-        aplicáveis, o BsiBot trata dados pessoais com base em um fundamento legal válido. Dependendo da finalidade e das
-        circunstâncias do tratamento, nos apoiamos em uma ou mais das seguintes bases legais:
+        aplicáveis, o FronBot trata dados pessoais com base em um fundamento legal válido. Dependendo da finalidade e
+        das circunstâncias do tratamento, nos apoiamos em uma ou mais das seguintes bases legais:
       </p>
       <ul>
         <li>
@@ -322,14 +323,14 @@ export function PrivacyPolicy() {
         </li>
       </ul>
       <p>
-        Quando o BsiBot atua como Operador de Dados, o respectivo cliente que atua como Controlador de Dados é
-        responsável por determinar a base legal aplicável ao tratamento dos Dados do Cliente. O BsiBot trata esses dados
-        de acordo com as instruções documentadas do cliente e com as leis de proteção de dados aplicáveis.
+        Quando o FronBot atua como Operador de Dados, o respectivo cliente que atua como Controlador de Dados é
+        responsável por determinar a base legal aplicável ao tratamento dos Dados do Cliente. O FronBot trata esses
+        dados de acordo com as instruções documentadas do cliente e com as leis de proteção de dados aplicáveis.
       </p>
 
       <h2>Fornecimento de Dados Pessoais</h2>
       <p>
-        O fornecimento de determinados dados pessoais é necessário para criar e gerenciar uma conta BsiBot, acessar
+        O fornecimento de determinados dados pessoais é necessário para criar e gerenciar uma conta FronBot, acessar
         funcionalidades relacionadas à conta e usar os Serviços pagos. Isso inclui informações exigidas para
         autenticação, administração da conta e gerenciamento de assinaturas.
       </p>
@@ -349,7 +350,7 @@ export function PrivacyPolicy() {
 
       <h2>Uso de Inteligência Artificial</h2>
       <p>
-        O BsiBot permite que os usuários acessem e operem tecnologias de inteligência artificial fornecidas por
+        O FronBot permite que os usuários acessem e operem tecnologias de inteligência artificial fornecidas por
         diferentes provedores, incluindo OpenAI, Anthropic, Google, xAI e outros serviços compatíveis ou modelos
         configurados localmente.
       </p>
@@ -381,9 +382,9 @@ export function PrivacyPolicy() {
         provedor recém-selecionado.
       </p>
       <p>
-        O BsiBot não transmite automaticamente todos os Dados do Cliente armazenados localmente a todos os provedores de
-        IA disponíveis. As informações transferidas dependem do provedor, da configuração do agente, da funcionalidade
-        solicitada e da atividade do usuário.
+        O FronBot não transmite automaticamente todos os Dados do Cliente armazenados localmente a todos os provedores
+        de IA disponíveis. As informações transferidas dependem do provedor, da configuração do agente, da
+        funcionalidade solicitada e da atividade do usuário.
       </p>
       <p>
         Os usuários também podem conectar modelos de IA hospedados localmente ou endpoints configurados de forma
@@ -396,14 +397,14 @@ export function PrivacyPolicy() {
         informações para melhoria ou treinamento de modelos podem variar entre eles.
       </p>
       <p>
-        O BsiBot não determina as políticas de tratamento de dados de provedores de IA selecionados de forma
+        O FronBot não determina as políticas de tratamento de dados de provedores de IA selecionados de forma
         independente. Os usuários devem analisar os termos do respectivo provedor antes de transmitir informações
         pessoais, confidenciais ou de outra forma sensíveis.
       </p>
 
       <h2>Tomada de Decisão Automatizada</h2>
       <p>
-        O BsiBot permite que os usuários criem e configurem agentes de IA capazes de executar tarefas, analisar
+        O FronBot permite que os usuários criem e configurem agentes de IA capazes de executar tarefas, analisar
         informações e realizar atividades automatizadas com base em suas instruções.
       </p>
       <p>
@@ -418,7 +419,7 @@ export function PrivacyPolicy() {
         direitos das pessoas.
       </p>
       <p>
-        O BsiBot continua responsável pelo cumprimento de suas próprias obrigações nos termos das leis de proteção de
+        O FronBot continua responsável pelo cumprimento de suas próprias obrigações nos termos das leis de proteção de
         dados aplicáveis, inclusive quando atua como Controlador de Dados ou Operador de Dados.
       </p>
 
@@ -445,7 +446,7 @@ export function PrivacyPolicy() {
         </li>
         <li>
           <strong>Integrações de Terceiros</strong> – aplicativos, plataformas ou serviços externos que os usuários
-          escolhem conectar ao BsiBot, incluindo Slack, Discord, Telegram, GitHub e outras integrações compatíveis. As
+          escolhem conectar ao FronBot, incluindo Slack, Discord, Telegram, GitHub e outras integrações compatíveis. As
           informações compartilhadas com esses serviços dependem das funcionalidades habilitadas pelos usuários e estão
           sujeitas aos termos e políticas de privacidade aplicáveis dos respectivos provedores.
         </li>
@@ -478,27 +479,27 @@ export function PrivacyPolicy() {
       </p>
       <p>
         Quando os usuários selecionam ou conectam de forma independente provedores de IA terceiros ou serviços externos,
-        esses provedores podem tratar dados pessoais segundo seus próprios termos e políticas de privacidade. O BsiBot
+        esses provedores podem tratar dados pessoais segundo seus próprios termos e políticas de privacidade. O FronBot
         não determina as finalidades e os meios do tratamento realizado de forma independente por esses provedores.
       </p>
 
       <h2>Prestadores de Serviços Terceirizados</h2>
       <p>
-        O BsiBot usa os seguintes prestadores de serviços terceirizados em conexão com a operação e a prestação dos
+        O FronBot usa os seguintes prestadores de serviços terceirizados em conexão com a operação e a prestação dos
         Serviços:
       </p>
       <ul>
         <li>
           <strong>Cloudflare</strong> – fornece serviços de infraestrutura e segurança que apoiam a operação do site do
-          BsiBot e das funcionalidades on-line relacionadas.
+          FronBot e das funcionalidades on-line relacionadas.
         </li>
         <li>
           <strong>Dedale AI, Corp. (operando como boat)</strong> – fornece infraestrutura de servidores virtuais em
-          nuvem usada para hospedar os ambientes de Servidor Hospedado do BsiBot.
+          nuvem usada para hospedar os ambientes de Servidor Hospedado do FronBot.
         </li>
         <li>
           <strong>Leaseweb Netherlands B.V. e Leaseweb USA, Inc.</strong> – fornecem servidores virtuais nos Países
-          Baixos e nos Estados Unidos usados para hospedar os ambientes de Servidor Hospedado do BsiBot.
+          Baixos e nos Estados Unidos usados para hospedar os ambientes de Servidor Hospedado do FronBot.
         </li>
         <li>
           <strong>Backblaze, Inc.</strong> – armazena arquivos criptografados de Servidores Hospedados cuja assinatura
@@ -515,14 +516,14 @@ export function PrivacyPolicy() {
       </p>
       <p>
         Os dados do cartão de pagamento e de faturamento são fornecidos diretamente à Stripe por meio de suas páginas de
-        pagamento. O BsiBot recebe apenas as informações necessárias para administrar assinaturas e transações
+        pagamento. O FronBot recebe apenas as informações necessárias para administrar assinaturas e transações
         relacionadas, incluindo planos de assinatura, períodos de faturamento, status de pagamento, valores e
-        referências de transações. O BsiBot não coleta nem armazena números completos de cartões de pagamento.
+        referências de transações. O FronBot não coleta nem armazena números completos de cartões de pagamento.
       </p>
 
       <h2>Provedores de IA e Integrações Opcionais</h2>
       <p>
-        O BsiBot permite que os usuários selecionem e configurem provedores de IA terceiros e conectem aplicativos,
+        O FronBot permite que os usuários selecionem e configurem provedores de IA terceiros e conectem aplicativos,
         plataformas, ferramentas e serviços externos de acordo com suas necessidades e preferências individuais. A gama
         de integrações disponíveis depende dos serviços e das configurações selecionados pelos usuários e não se limita
         a uma lista predefinida de provedores.
@@ -537,24 +538,24 @@ export function PrivacyPolicy() {
         Os provedores terceiros tratam dados pessoais de acordo com seus termos, políticas de privacidade e disposições
         contratuais aplicáveis. Dependendo da natureza do serviço e das atividades de tratamento envolvidas, esses
         provedores podem atuar como Controladores de Dados ou Operadores de Dados independentes. Quando um provedor
-        terceiro trata dados pessoais em nome do BsiBot, aplicam-se disposições contratuais e salvaguardas de proteção
+        terceiro trata dados pessoais em nome do FronBot, aplicam-se disposições contratuais e salvaguardas de proteção
         de dados adequadas.
       </p>
-      <p>O BsiBot não vende nem aluga dados pessoais a terceiros.</p>
+      <p>O FronBot não vende nem aluga dados pessoais a terceiros.</p>
 
       <h2>Dados de Usuário do Google</h2>
       <p>
-        O BsiBot permite que os usuários conectem suas contas Google e autorizem agentes de IA a acessar serviços do
-        Google por meio das APIs do Google. Esta seção descreve como o BsiBot acessa, usa, armazena e compartilha
+        O FronBot permite que os usuários conectem suas contas Google e autorizem agentes de IA a acessar serviços do
+        Google por meio das APIs do Google. Esta seção descreve como o FronBot acessa, usa, armazena e compartilha
         informações recebidas das APIs do Google ("Dados de Usuário do Google") e complementa as demais disposições
         desta Política de Privacidade.
       </p>
 
       <h3>Dados de Usuário do Google que Acessamos</h3>
       <p>
-        O BsiBot acessa Dados de Usuário do Google somente depois que o usuário conecta uma conta Google e concede as
+        O FronBot acessa Dados de Usuário do Google somente depois que o usuário conecta uma conta Google e concede as
         permissões exibidas na tela de consentimento do Google. Dependendo das permissões concedidas e das
-        funcionalidades usadas, o BsiBot pode acessar as seguintes informações:
+        funcionalidades usadas, o FronBot pode acessar as seguintes informações:
       </p>
       <ul>
         <li>
@@ -584,7 +585,7 @@ export function PrivacyPolicy() {
 
       <h3>Como Usamos os Dados de Usuário do Google</h3>
       <p>
-        O BsiBot usa os Dados de Usuário do Google exclusivamente para fornecer as funcionalidades solicitadas pelos
+        O FronBot usa os Dados de Usuário do Google exclusivamente para fornecer as funcionalidades solicitadas pelos
         usuários, incluindo:
       </p>
       <ul>
@@ -603,19 +604,20 @@ export function PrivacyPolicy() {
           técnicos.
         </li>
       </ul>
-      <p>O BsiBot não usa os Dados de Usuário do Google para fins de publicidade, marketing ou criação de perfis.</p>
+      <p>O FronBot não usa os Dados de Usuário do Google para fins de publicidade, marketing ou criação de perfis.</p>
 
       <h3>Armazenamento dos Dados de Usuário do Google</h3>
       <p>
         Os Dados de Usuário do Google e os tokens de acesso usados para conectar-se aos serviços do Google são
-        armazenados no computador ou servidor que executa o respectivo ambiente BsiBot. Quando os usuários usam serviços
-        de servidores hospedados, essas informações são armazenadas na infraestrutura alocada ao respectivo servidor.
+        armazenados no computador ou servidor que executa o respectivo ambiente FronBot. Quando os usuários usam
+        serviços de servidores hospedados, essas informações são armazenadas na infraestrutura alocada ao respectivo
+        servidor.
       </p>
       <p>
-        O serviço central de contas do BsiBot apenas retransmite a troca de códigos de autorização e tokens de acesso
-        entre o ambiente BsiBot do usuário e o Google. Ele não armazena tokens de acesso, tokens de atualização nem
+        O serviço central de contas do FronBot apenas retransmite a troca de códigos de autorização e tokens de acesso
+        entre o ambiente FronBot do usuário e o Google. Ele não armazena tokens de acesso, tokens de atualização nem
         quaisquer outros Dados de Usuário do Google, e os Dados de Usuário do Google não são armazenados no banco de
-        dados central de contas do BsiBot.
+        dados central de contas do FronBot.
       </p>
       <p>
         Os Dados de Usuário do Google não são incluídos em eventos de análise de produto nem em relatórios de
@@ -624,13 +626,13 @@ export function PrivacyPolicy() {
 
       <h3>Compartilhamento dos Dados de Usuário do Google</h3>
       <p>
-        O BsiBot não vende nem aluga Dados de Usuário do Google e não os transfere para plataformas de publicidade,
+        O FronBot não vende nem aluga Dados de Usuário do Google e não os transfere para plataformas de publicidade,
         corretores de dados ou revendedores de informações.
       </p>
       <p>
         Os Dados de Usuário do Google são transmitidos ao provedor de IA terceiro selecionado pelo usuário somente
         quando um agente de IA executa uma tarefa que exige essas informações, e apenas na medida necessária para
-        concluir essa tarefa. O BsiBot não transmite Dados de Usuário do Google a provedores de IA em segundo plano nem
+        concluir essa tarefa. O FronBot não transmite Dados de Usuário do Google a provedores de IA em segundo plano nem
         para finalidades não relacionadas à tarefa solicitada. Essas informações são tratadas pelo provedor selecionado
         conforme descrito na seção Uso de Inteligência Artificial.
       </p>
@@ -647,7 +649,7 @@ export function PrivacyPolicy() {
 
       <h3>Conformidade com a Política de Dados do Usuário dos Serviços de API do Google</h3>
       <p>
-        O uso e a transferência, pelo BsiBot, para qualquer outro aplicativo, de informações recebidas das APIs do
+        O uso e a transferência, pelo FronBot, para qualquer outro aplicativo, de informações recebidas das APIs do
         Google obedecerão à{" "}
         <a href="https://developers.google.com/terms/api-services-user-data-policy">
           Política de Dados do Usuário dos Serviços de API do Google
@@ -655,13 +657,13 @@ export function PrivacyPolicy() {
         , incluindo os requisitos de Uso Limitado.
       </p>
       <p lang="en">
-        BsiBot's use and transfer to any other app of information received from Google APIs will adhere to the{" "}
+        FronBot's use and transfer to any other app of information received from Google APIs will adhere to the{" "}
         <a href="https://developers.google.com/terms/api-services-user-data-policy">
           Google API Services User Data Policy
         </a>
         , including the Limited Use requirements.
       </p>
-      <p>Em particular, o BsiBot:</p>
+      <p>Em particular, o FronBot:</p>
       <ul>
         <li>
           usa os Dados de Usuário do Google somente para fornecer ou melhorar recursos voltados ao usuário que sejam
@@ -693,37 +695,37 @@ export function PrivacyPolicy() {
 
       <h3>Retenção e Exclusão dos Dados de Usuário do Google</h3>
       <p>
-        Os Dados de Usuário do Google são retidos no ambiente BsiBot do usuário pelo tempo necessário para fornecer as
+        Os Dados de Usuário do Google são retidos no ambiente FronBot do usuário pelo tempo necessário para fornecer as
         funcionalidades solicitadas ou até que sejam excluídos pelo usuário.
       </p>
       <p>
         Os usuários podem desconectar uma conta Google nas configurações do aplicativo a qualquer momento. Desconectar
         uma conta Google exclui os tokens de acesso associados e interrompe novos acessos aos Dados de Usuário do
-        Google. Os usuários também podem revogar o acesso do BsiBot nas configurações da sua Conta do Google em{" "}
+        Google. Os usuários também podem revogar o acesso do FronBot nas configurações da sua Conta do Google em{" "}
         <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.
       </p>
       <p>
         A revogação do acesso não exclui automaticamente os Dados de Usuário do Google anteriormente recuperados e
-        armazenados no ambiente BsiBot do usuário, incluindo conversas, históricos de tarefas e memórias de agentes que
+        armazenados no ambiente FronBot do usuário, incluindo conversas, históricos de tarefas e memórias de agentes que
         contenham essas informações. Os usuários podem excluir essas informações dentro do aplicativo ou remover o
         respectivo ambiente, conforme descrito na seção Exclusão da Conta e Remoção de Dados.
       </p>
       <p>
-        Os usuários podem entrar em contato com o BsiBot pelo e-mail <PrivacyEmail /> para solicitar informações sobre o
-        tratamento de Dados de Usuário do Google ou a sua exclusão.
+        Os usuários podem entrar em contato com o FronBot pelo e-mail <PrivacyEmail /> para solicitar informações sobre
+        o tratamento de Dados de Usuário do Google ou a sua exclusão.
       </p>
 
       <h2>Armazenamento de Dados e Processamento Local</h2>
       <p>
-        O BsiBot permite que os usuários armazenem e gerenciem suas conversas, seus arquivos e outros conteúdos em seus
+        O FronBot permite que os usuários armazenem e gerenciem suas conversas, seus arquivos e outros conteúdos em seus
         próprios dispositivos ou em servidores hospedados, dependendo de como escolhem usar os Serviços. Informações da
         conta e outros dados necessários para a operação dos Serviços podem ser tratados por meio da infraestrutura
-        central do BsiBot, conforme descrito nesta Política de Privacidade.
+        central do FronBot, conforme descrito nesta Política de Privacidade.
       </p>
 
       <h2>Análise de Produto e Anonimização</h2>
       <p>
-        O BsiBot usa um serviço de análise auto-hospedado para monitorar o desempenho, o funcionamento e o uso dos
+        O FronBot usa um serviço de análise auto-hospedado para monitorar o desempenho, o funcionamento e o uso dos
         Serviços. As informações coletadas incluem uso de recursos, atividade no aplicativo, desempenho técnico,
         categorias de erro e outras estatísticas operacionais necessárias para manter e melhorar os Serviços.
       </p>
@@ -740,10 +742,10 @@ export function PrivacyPolicy() {
       <p>
         Determinadas informações permanecem identificáveis quando necessário para a autenticação da conta, a segurança e
         o gerenciamento de pagamentos ou assinaturas. Os dados do cartão de pagamento são processados pela Stripe e não
-        são armazenados pelo BsiBot.
+        são armazenados pelo FronBot.
       </p>
       <p>
-        O BsiBot não inclui conteúdo de conversas, prompts, respostas geradas por IA, conteúdo de arquivos, credenciais
+        O FronBot não inclui conteúdo de conversas, prompts, respostas geradas por IA, conteúdo de arquivos, credenciais
         ou outros Dados do Cliente em eventos de análise de produto.
       </p>
       <p>
@@ -754,7 +756,7 @@ export function PrivacyPolicy() {
 
       <h2>Segurança de Dados</h2>
       <p>
-        O BsiBot implementa medidas técnicas e organizacionais adequadas para garantir um nível de segurança apropriado
+        O FronBot implementa medidas técnicas e organizacionais adequadas para garantir um nível de segurança apropriado
         aos riscos associados ao tratamento de dados pessoais. Essas medidas são projetadas para proteger os dados
         pessoais contra destruição, perda, alteração, divulgação não autorizada ou acesso, de forma acidental ou
         ilícita.
@@ -773,13 +775,13 @@ export function PrivacyPolicy() {
         <li>avaliação e aprimoramento regulares das práticas de segurança.</li>
       </ul>
       <p>
-        O BsiBot permite que os usuários armazenem e gerenciem Dados do Cliente em seus próprios dispositivos ou em
+        O FronBot permite que os usuários armazenem e gerenciem Dados do Cliente em seus próprios dispositivos ou em
         servidores hospedados. A segurança dos dados armazenados em ambientes gerenciados pelo usuário também depende do
         sistema operacional, da configuração do dispositivo, das permissões de acesso e das medidas de segurança
         implementadas pelo respectivo usuário ou organização.
       </p>
       <p>
-        Os agentes de IA que operam por meio do BsiBot podem acessar e modificar arquivos locais, executar comandos,
+        Os agentes de IA que operam por meio do FronBot podem acessar e modificar arquivos locais, executar comandos,
         interagir com aplicativos externos e realizar outras atividades usando as permissões disponíveis ao aplicativo.
         Os usuários são informados sobre esses recursos e devem considerar cuidadosamente as informações e os recursos
         que tornam acessíveis aos agentes.
@@ -789,15 +791,14 @@ export function PrivacyPolicy() {
         sensíveis sempre que possível e mantenham backups e medidas de segurança adequados.
       </p>
       <p>
-        Embora o BsiBot adote medidas adequadas para proteger os dados pessoais, nenhum método de transmissão ou
+        Embora o FronBot adote medidas adequadas para proteger os dados pessoais, nenhum método de transmissão ou
         armazenamento eletrônico pode garantir segurança absoluta.
       </p>
 
       <h2>Transferências Internacionais de Dados</h2>
       <p>
-        O BsiBot está estabelecido na Polônia e trata dados pessoais principalmente dentro do Espaço Econômico Europeu
-        (EEE), incluindo dados armazenados em servidores hospedados localizados na União Europeia. Um servidor hospedado
-        comprado em dólares americanos ou reais brasileiros pode estar localizado nos Estados Unidos.
+        O FronBot é operado por uma empresa estabelecida no Brasil. Alguns prestadores de serviços podem tratar dados
+        pessoais fora do Brasil, e um servidor hospedado pode estar localizado na União Europeia ou nos Estados Unidos.
       </p>
       <p>
         No entanto, a prestação dos Serviços pode envolver transferências de dados pessoais para fora do EEE,
@@ -805,7 +806,7 @@ export function PrivacyPolicy() {
         integrações externas tratam informações em outras jurisdições.
       </p>
       <p>
-        Quando o BsiBot transfere dados pessoais para fora do EEE, garantimos que essas transferências estejam em
+        Quando o FronBot transfere dados pessoais para fora do EEE, garantimos que essas transferências estejam em
         conformidade com as leis de proteção de dados aplicáveis, incluindo o Capítulo V do GDPR.
       </p>
       <p>
@@ -826,7 +827,7 @@ export function PrivacyPolicy() {
 
       <h2>Retenção de Dados</h2>
       <p>
-        O BsiBot retém dados pessoais somente pelo tempo necessário para cumprir as finalidades para as quais foram
+        O FronBot retém dados pessoais somente pelo tempo necessário para cumprir as finalidades para as quais foram
         coletados, incluindo fornecer os Serviços, manter a segurança das contas, gerenciar assinaturas, cumprir
         obrigações legais aplicáveis, resolver disputas e proteger nossos interesses legítimos.
       </p>
@@ -866,7 +867,7 @@ export function PrivacyPolicy() {
         </li>
       </ul>
       <p>
-        Quando o BsiBot trata dados pessoais em nome de clientes que atuam como Controladores de Dados, a retenção e a
+        Quando o FronBot trata dados pessoais em nome de clientes que atuam como Controladores de Dados, a retenção e a
         exclusão desses dados são regidas pelas instruções documentadas deles, pelas disposições contratuais aplicáveis
         e pelos requisitos legais.
       </p>
@@ -877,16 +878,16 @@ export function PrivacyPolicy() {
 
       <h2>Exclusão da Conta e Remoção de Dados</h2>
       <p>
-        Os usuários podem solicitar a exclusão da sua conta BsiBot e dos dados pessoais associados, de acordo com as
+        Os usuários podem solicitar a exclusão da sua conta FronBot e dos dados pessoais associados, de acordo com as
         leis de proteção de dados aplicáveis.
       </p>
       <p>
-        Após a exclusão da conta, o BsiBot remove os dados pessoais associados a ela dos seus serviços centrais de
+        Após a exclusão da conta, o FronBot remove os dados pessoais associados a ela dos seus serviços centrais de
         contas, exceto quando a retenção continuada for necessária para cumprir obrigações legais, proteger interesses
         legítimos ou manter registros essenciais de segurança e operação.
       </p>
       <p>
-        Como o BsiBot permite que os usuários armazenem Dados do Cliente em seus próprios dispositivos ou em servidores
+        Como o FronBot permite que os usuários armazenem Dados do Cliente em seus próprios dispositivos ou em servidores
         gerenciados de forma independente, a exclusão de uma conta não remove automaticamente conversas, arquivos,
         espaços de trabalho de agentes ou outras informações armazenadas nesses ambientes. Os usuários são responsáveis
         por gerenciar e excluir esses dados armazenados localmente.
@@ -898,7 +899,7 @@ export function PrivacyPolicy() {
         permanecer quando necessário para manter a integridade e a segurança dos Serviços.
       </p>
       <p>
-        O conteúdo publicado por meio das funcionalidades de compartilhamento do BsiBot, incluindo modelos de agentes
+        O conteúdo publicado por meio das funcionalidades de compartilhamento do FronBot, incluindo modelos de agentes
         disponíveis publicamente, pode ser despublicado ou removido. Determinados identificadores e registros técnicos
         podem ser retidos para impedir que links públicos usados anteriormente sejam reatribuídos.
       </p>
@@ -907,7 +908,7 @@ export function PrivacyPolicy() {
         provedores de IA externos, estão sujeitas às políticas de retenção e exclusão aplicáveis desses provedores.
       </p>
       <p>
-        Os usuários podem entrar em contato com o BsiBot usando os dados de contato fornecidos nesta Política de
+        Os usuários podem entrar em contato com o FronBot usando os dados de contato fornecidos nesta Política de
         Privacidade para solicitar informações sobre a exclusão de seus dados pessoais ou exercer os direitos de
         privacidade aplicáveis.
       </p>
@@ -946,10 +947,10 @@ export function PrivacyPolicy() {
         um mês, sujeito a quaisquer prorrogações permitidas pela legislação aplicável.
       </p>
       <p>
-        Quando o BsiBot trata dados pessoais exclusivamente em nome de um cliente como Operador de Dados, as
+        Quando o FronBot trata dados pessoais exclusivamente em nome de um cliente como Operador de Dados, as
         solicitações relativas a esses dados pessoais devem, em geral, ser direcionadas ao respectivo cliente que atua
-        como Controlador de Dados. O BsiBot auxiliará seus clientes a responder a essas solicitações quando exigido pela
-        legislação aplicável ou por disposições contratuais.
+        como Controlador de Dados. O FronBot auxiliará seus clientes a responder a essas solicitações quando exigido
+        pela legislação aplicável ou por disposições contratuais.
       </p>
       <p>
         Se você acredita que os seus dados pessoais foram tratados em violação das leis de proteção de dados aplicáveis,
@@ -957,13 +958,13 @@ export function PrivacyPolicy() {
       </p>
       <p>
         Dependendo do seu país de residência, você também pode ter direitos de privacidade adicionais segundo as leis
-        locais aplicáveis. O BsiBot respeitará esses direitos quando exigido e processará as solicitações relacionadas
+        locais aplicáveis. O FronBot respeitará esses direitos quando exigido e processará as solicitações relacionadas
         de acordo com os requisitos legais aplicáveis na sua jurisdição.
       </p>
 
       <h2>Uso de cookies</h2>
       <p>
-        O BsiBot não usa cookies ou tecnologias semelhantes para publicidade, marketing, criação de perfis
+        O FronBot não usa cookies ou tecnologias semelhantes para publicidade, marketing, criação de perfis
         comportamentais, análise ou rastreamento entre sites.
       </p>
       <p>
@@ -988,7 +989,7 @@ export function PrivacyPolicy() {
       <h2>Serviços externos</h2>
       <p>
         A Plataforma pode se integrar a serviços externos ou fornecer acesso a eles. A coleta e o tratamento de
-        informações por esses serviços são regidos pelas próprias políticas de privacidade e termos deles. O BsiBot não
+        informações por esses serviços são regidos pelas próprias políticas de privacidade e termos deles. O FronBot não
         é responsável pelas práticas de privacidade nem pelo conteúdo de quaisquer serviços externos.
       </p>
 
@@ -1005,7 +1006,7 @@ export function PrivacyPolicy() {
       <h2>Contato</h2>
       <p>
         Para quaisquer dúvidas sobre esta Política de Privacidade, o tratamento de dados pessoais ou o exercício dos
-        seus direitos de proteção de dados, entre em contato com o BsiBot usando os seguintes dados de contato:
+        seus direitos de proteção de dados, entre em contato com o FronBot usando os seguintes dados de contato:
       </p>
       <p>
         E-mail: <PrivacyEmail />

@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/solid-router";
 
-const CONTACT_EMAIL = "hello@bsiautomacao.com.br";
+const CONTACT_EMAIL = "bsisistemaautomacao@gmail.com";
 const PRICING_LABEL = "http://bot.bsiautomacao.com.br/pricing";
 
 export function Terms() {
@@ -10,9 +10,9 @@ export function Terms() {
 
       <h2>Aceitação dos Termos e Condições</h2>
       <p>
-        Estes Termos e Condições ("Termos") regem o uso do BsiBot e constituem um contrato juridicamente vinculante
-        entre você e o BsiBot. Ao acessar ou usar os Serviços, você concorda com estes Termos. Se você estiver agindo em
-        nome de uma organização, você declara que tem autoridade para aceitar estes Termos em nome dela.
+        Estes Termos e Condições ("Termos") regem o uso do FronBot e constituem um contrato juridicamente vinculante
+        entre você e o FronBot. Ao acessar ou usar os Serviços, você concorda com estes Termos. Se você estiver agindo
+        em nome de uma organização, você declara que tem autoridade para aceitar estes Termos em nome dela.
       </p>
 
       <h2>Contas e Elegibilidade</h2>
@@ -22,14 +22,14 @@ export function Terms() {
       </p>
       <p>
         Você é responsável por manter a confidencialidade e a segurança das credenciais da sua conta e por todas as
-        atividades realizadas por meio da sua conta. Você concorda em notificar o BsiBot sem demora injustificada caso
+        atividades realizadas por meio da sua conta. Você concorda em notificar o FronBot sem demora injustificada caso
         tome conhecimento de qualquer acesso ou uso não autorizado da sua conta ou de qualquer outro incidente de
         segurança que afete a sua conta.
       </p>
 
       <h2>Descrição dos Serviços</h2>
       <p>
-        O BsiBot é uma plataforma com código-fonte disponível que permite aos usuários criar, configurar, gerenciar e
+        O FronBot é uma plataforma com código-fonte disponível que permite aos usuários criar, configurar, gerenciar e
         colaborar com agentes de inteligência artificial ("Agentes de IA").
       </p>
       <p>Dependendo da funcionalidade selecionada, os usuários podem:</p>
@@ -44,11 +44,11 @@ export function Terms() {
         <li>descobrir, instalar e compartilhar agentes, plugins e habilidades por meio do Marketplace;</li>
         <li>colaborar com outros usuários autorizados; e</li>
         <li>
-          operar o BsiBot em seus próprios dispositivos ou servidores ou por meio de serviços opcionais de servidor
+          operar o FronBot em seus próprios dispositivos ou servidores ou por meio de serviços opcionais de servidor
           hospedado.
         </li>
       </ul>
-      <p>O BsiBot atua como um ambiente de software para acessar e coordenar tecnologias de IA.</p>
+      <p>O FronBot atua como um ambiente de software para acessar e coordenar tecnologias de IA.</p>
       <p>
         A disponibilidade de recursos individuais pode depender do dispositivo do usuário, do sistema operacional, do
         provedor de IA selecionado, dos serviços conectados, da configuração da conta e do plano de assinatura.
@@ -56,20 +56,20 @@ export function Terms() {
 
       <h2>Uso Não Comercial</h2>
       <p>
-        O BsiBot está disponível gratuitamente para uso pessoal e não comercial, sujeito à licença de software aplicável
-        à versão em questão.
+        O FronBot está disponível gratuitamente para uso pessoal e não comercial, sujeito à licença de software
+        aplicável à versão em questão.
       </p>
       <p>
-        Os usuários podem operar o BsiBot em seus próprios computadores sem adquirir um Servidor Hospedado ou uma
+        Os usuários podem operar o FronBot em seus próprios computadores sem adquirir um Servidor Hospedado ou uma
         Licença Comercial.
       </p>
 
       <h2>Uso Comercial</h2>
       <p>
-        O Uso Comercial do BsiBot exige uma Licença Comercial válida, salvo quando permitido de outra forma pela licença
-        de software aplicável.
+        O Uso Comercial do FronBot exige uma Licença Comercial válida, salvo quando permitido de outra forma pela
+        licença de software aplicável.
       </p>
-      <p>O BsiBot oferece dois planos de Licença Comercial:</p>
+      <p>O FronBot oferece dois planos de Licença Comercial:</p>
       <ul>
         <li>Licença Starter – destinada a um único usuário individual (um Assento).</li>
         <li>
@@ -88,12 +88,12 @@ export function Terms() {
       <p>
         As regras detalhadas que regem as Licenças Comerciais, incluindo atribuições de Assentos, Assentos adicionais,
         renovações, cancelamentos e direitos de uso comercial, estão estabelecidas no documento separado{" "}
-        <Link to="/commercial-license">Contrato de Licença Comercial do BsiBot</Link>.
+        <Link to="/commercial-license">Contrato de Licença Comercial do FronBot</Link>.
       </p>
 
       <h2>Serviços de Servidor Hospedado</h2>
       <p>
-        O BsiBot oferece Serviços de Servidor Hospedado opcionais, que permitem aos usuários operar o BsiBot em
+        O FronBot oferece Serviços de Servidor Hospedado opcionais, que permitem aos usuários operar o FronBot em
         infraestrutura hospedada em vez de em seus próprios computadores ou em servidores gerenciados de forma
         independente.
       </p>
@@ -152,9 +152,9 @@ export function Terms() {
         destes Termos.
       </p>
 
-      <h2>Créditos BsiBot</h2>
+      <h2>Créditos FronBot</h2>
       <p>
-        Os créditos BsiBot ("Créditos") são unidades pré-pagas que você compra com um pagamento único. A compra de
+        Os créditos FronBot ("Créditos") são unidades pré-pagas que você compra com um pagamento único. A compra de
         Créditos não é uma assinatura e não é renovada. O preço, a moeda, a quantidade de Créditos e os impostos são
         exibidos antes de você pagar. Todos os pagamentos de Créditos são processados por meio da Stripe.
       </p>
@@ -163,7 +163,7 @@ export function Terms() {
         Uma licença comercial paga também inclui Créditos gratuitos todos os meses: 50 Créditos para uma licença Starter
         e 100 Créditos para uma licença Team, mais 50 Créditos para cada usuário além do primeiro. Os Créditos gratuitos
         vão para o saldo do titular da licença no início de cada mês pago, inclusive durante uma licença anual. Um
-        período de teste gratuito não os inclui. O BsiBot usa os Créditos gratuitos antes dos Créditos comprados. Os
+        período de teste gratuito não os inclui. O FronBot usa os Créditos gratuitos antes dos Créditos comprados. Os
         Créditos gratuitos não utilizados expiram no fim do respectivo mês. Quando o titular move Créditos gratuitos
         para um servidor, eles mantêm a mesma data de término. Quando uma licença muda durante um mês, os Créditos
         gratuitos desse mês não mudam. Os Créditos gratuitos não têm valor em dinheiro e não são reembolsados.
@@ -182,22 +182,22 @@ export function Terms() {
       <p>
         Os Créditos não são reembolsados, e a oferta de reembolso em até 2 horas prevista em "Direito de Arrependimento
         do Consumidor" não se aplica aos Créditos. Isso não limita os seus direitos legais obrigatórios. Quando você for
-        um consumidor com direito legal de arrependimento, poderá pedir, no checkout, que o BsiBot entregue os Créditos
+        um consumidor com direito legal de arrependimento, poderá pedir, no checkout, que o FronBot entregue os Créditos
         imediatamente. Nesse caso, você perde o direito de arrependimento quando os Créditos forem entregues ao saldo.
       </p>
       <p>
-        Quando um pagamento de Créditos é reembolsado ou uma contestação é perdida, o BsiBot retira os Créditos desse
+        Quando um pagamento de Créditos é reembolsado ou uma contestação é perdida, o FronBot retira os Créditos desse
         pagamento do saldo que os recebeu, até o limite dos Créditos que nele restarem.
       </p>
 
       <h2>Celebração e Duração do Contrato</h2>
       <p>
-        Um contrato para o uso da Plataforma BsiBot é celebrado quando o Usuário conclui o processo de cadastro e aceita
-        estes Termos.
+        Um contrato para o uso da Plataforma FronBot é celebrado quando o Usuário conclui o processo de cadastro e
+        aceita estes Termos.
       </p>
       <p>
-        O uso do software BsiBot está sujeito à licença aplicável à versão do software em questão. O Uso Comercial é
-        regido pelo Contrato de Licença Comercial do BsiBot, um documento separado que estabelece as condições para a
+        O uso do software FronBot está sujeito à licença aplicável à versão do software em questão. O Uso Comercial é
+        regido pelo Contrato de Licença Comercial do FronBot, um documento separado que estabelece as condições para a
         obtenção, a renovação e a rescisão de Licenças Comerciais.
       </p>
       <p>
@@ -214,7 +214,7 @@ export function Terms() {
 
       <h2>Requisitos Técnicos</h2>
       <p>
-        O acesso e o uso do BsiBot exigem um dispositivo compatível, um sistema operacional suportado pela versão do
+        O acesso e o uso do FronBot exigem um dispositivo compatível, um sistema operacional suportado pela versão do
         software em questão e quaisquer componentes técnicos adicionais necessários para as funcionalidades
         selecionadas.
       </p>
@@ -225,13 +225,13 @@ export function Terms() {
         compatíveis ou acesso a serviços externos.
       </p>
       <p>
-        Os usuários que operam o BsiBot em seus próprios dispositivos ou em infraestrutura gerenciada de forma
+        Os usuários que operam o FronBot em seus próprios dispositivos ou em infraestrutura gerenciada de forma
         independente são responsáveis por garantir que o seu ambiente operacional atenda aos requisitos técnicos
         aplicáveis e esteja adequadamente configurado e mantido.
       </p>
       <p>
         Informações sobre sistemas operacionais suportados, compatibilidade, procedimentos de instalação e outros
-        requisitos técnicos estão disponíveis no site e na documentação oficiais do BsiBot.
+        requisitos técnicos estão disponíveis no site e na documentação oficiais do FronBot.
       </p>
 
       <h2>Uso Aceitável e Atividades Proibidas</h2>
@@ -268,26 +268,28 @@ export function Terms() {
         legais.
       </p>
       <p>
-        O BsiBot pode adotar medidas adequadas e proporcionais em resposta a violações destes Termos, observada a lei
+        O FronBot pode adotar medidas adequadas e proporcionais em resposta a violações destes Termos, observada a lei
         aplicável.
       </p>
 
       <h2>Licença de Software e Propriedade Intelectual</h2>
       <p>
         O Software é disponibilizado sob a licença aplicável à versão em questão. As licenças de software aplicáveis
-        estão disponíveis no repositório oficial de código-fonte do BsiBot.
+        estão disponíveis no repositório oficial de código-fonte do FronBot.
       </p>
       <p>
-        O Uso Comercial do BsiBot exige uma Licença Comercial válida, salvo quando permitido de outra forma pela licença
-        de software aplicável. Os direitos e as condições pertinentes são regidos pelo Contrato de Licença Comercial do
-        BsiBot, um documento separado.
+        O Uso Comercial do FronBot exige uma Licença Comercial válida, salvo quando permitido de outra forma pela
+        licença de software aplicável. Os direitos e as condições pertinentes são regidos pelo Contrato de Licença
+        Comercial do FronBot, um documento separado.
       </p>
       <p>
-        O BsiBot e os direitos de propriedade intelectual a ele associados pertencem à Synthetify Labs sp. z o.o.,
-        exceto os componentes de terceiros, que permanecem sujeitos às respectivas licenças.
+        O FronBot é baseado em software com direitos autorais de 2026 da Synthetify Labs spółka z ograniczoną
+        odpowiedzialnością, distribuído sob a <a href="/license">PolyForm Noncommercial License 1.0.0</a>. Os direitos
+        sobre o software original pertencem à sua titular, e os componentes de terceiros permanecem sujeitos às
+        respectivas licenças.
       </p>
       <p>
-        O nome BsiBot, os logotipos, as marcas e outros elementos de identidade visual são protegidos pelas leis de
+        O nome FronBot, os logotipos, as marcas e outros elementos de identidade visual são protegidos pelas leis de
         propriedade intelectual aplicáveis. Os usuários não podem usar esses materiais sem autorização, salvo conforme
         permitido pela lei aplicável ou pela licença pertinente.
       </p>
@@ -311,18 +313,18 @@ export function Terms() {
       </p>
       <p>
         Quando você optar por publicar ou compartilhar Conteúdo do Usuário por meio das funcionalidades de
-        compartilhamento público do BsiBot, você concede ao BsiBot uma licença não exclusiva, mundial e isenta de
+        compartilhamento público do FronBot, você concede ao FronBot uma licença não exclusiva, mundial e isenta de
         royalties para hospedar, reproduzir, exibir, distribuir e adaptar tecnicamente esse conteúdo, exclusivamente na
         medida necessária para fornecer a respectiva funcionalidade de publicação ou compartilhamento.
       </p>
       <p>
-        Essa licença não transfere ao BsiBot a titularidade do Conteúdo do Usuário. Ela se aplica durante o período em
+        Essa licença não transfere ao FronBot a titularidade do Conteúdo do Usuário. Ela se aplica durante o período em
         que o respectivo conteúdo for disponibilizado por meio dos Serviços, acrescido de qualquer período adicional
         razoavelmente necessário para concluir a sua remoção, observada a lei aplicável.
       </p>
       <p>
-        O BsiBot não adquire a titularidade do Conteúdo do Usuário somente porque ele é criado, armazenado ou processado
-        com o uso da Plataforma.
+        O FronBot não adquire a titularidade do Conteúdo do Usuário somente porque ele é criado, armazenado ou
+        processado com o uso da Plataforma.
       </p>
 
       <h2>Resultados Gerados por IA</h2>
@@ -335,8 +337,8 @@ export function Terms() {
         intelectual aplicáveis e, quando pertinente, dos termos do provedor de IA selecionado.
       </p>
       <p>
-        O BsiBot não garante, de forma independente, que os Resultados de IA se qualifiquem para proteção de propriedade
-        intelectual, sejam originais ou não se assemelhem a conteúdos gerados para outros usuários.
+        O FronBot não garante, de forma independente, que os Resultados de IA se qualifiquem para proteção de
+        propriedade intelectual, sejam originais ou não se assemelhem a conteúdos gerados para outros usuários.
       </p>
       <p>
         Os usuários são responsáveis por revisar os Resultados de IA e por garantir que o uso pretendido esteja em
@@ -345,8 +347,8 @@ export function Terms() {
 
       <h2>Agentes de IA e Atividades Automatizadas</h2>
       <p>
-        O BsiBot permite aos usuários criar e configurar Agentes de IA capazes de realizar tarefas, executar instruções,
-        interagir com aplicativos e realizar atividades automatizadas.
+        O FronBot permite aos usuários criar e configurar Agentes de IA capazes de realizar tarefas, executar
+        instruções, interagir com aplicativos e realizar atividades automatizadas.
       </p>
       <p>
         Dependendo das funcionalidades habilitadas, do ambiente operacional e das permissões disponíveis para o
@@ -388,7 +390,7 @@ export function Terms() {
         incompletos, inesperados ou de outra forma inadequados.
       </p>
       <p>
-        O BsiBot não garante que os Agentes de IA interpretarão corretamente todas as instruções, concluirão com êxito
+        O FronBot não garante que os Agentes de IA interpretarão corretamente todas as instruções, concluirão com êxito
         todas as tarefas ou produzirão resultados adequados a uma finalidade específica.
       </p>
       <p>
@@ -398,11 +400,11 @@ export function Terms() {
         Informações geradas por IA não constituem aconselhamento profissional apenas por serem produzidas por meio da
         Plataforma. Quando apropriado, os usuários devem buscar a orientação de um profissional qualificado.
       </p>
-      <p>Nada nesta seção exclui qualquer responsabilidade que o BsiBot deva assumir segundo a lei aplicável.</p>
+      <p>Nada nesta seção exclui qualquer responsabilidade que o FronBot deva assumir segundo a lei aplicável.</p>
 
       <h2>Provedores de IA e Integrações de Terceiros</h2>
       <p>
-        O BsiBot permite aos usuários conectar provedores de IA, aplicativos externos, APIs, ferramentas e outros
+        O FronBot permite aos usuários conectar provedores de IA, aplicativos externos, APIs, ferramentas e outros
         serviços de sua escolha.
       </p>
       <p>
@@ -422,20 +424,20 @@ export function Terms() {
       </p>
       <p>
         As taxas cobradas por provedores de IA externos ou por serviços conectados são separadas das taxas devidas ao
-        BsiBot, salvo indicação expressa em contrário.
+        FronBot, salvo indicação expressa em contrário.
       </p>
       <p>
-        O BsiBot não controla o funcionamento independente, as condições comerciais nem a disponibilidade dos serviços
+        O FronBot não controla o funcionamento independente, as condições comerciais nem a disponibilidade dos serviços
         de terceiros.
       </p>
       <p>
-        O BsiBot não será responsável por falhas, interrupções, restrições ou alterações atribuíveis exclusivamente a
+        O FronBot não será responsável por falhas, interrupções, restrições ou alterações atribuíveis exclusivamente a
         serviços de terceiros selecionados de forma independente, exceto na medida em que tal responsabilidade decorra
         da lei aplicável.
       </p>
 
       <h2>Equipes e Ambientes Compartilhados</h2>
-      <p>O BsiBot permite aos usuários colaborar em ambientes compartilhados e organizar Agentes de IA em equipes.</p>
+      <p>O FronBot permite aos usuários colaborar em ambientes compartilhados e organizar Agentes de IA em equipes.</p>
       <p>
         Dependendo da respectiva configuração, usuários autorizados podem acessar espaços de trabalho compartilhados,
         gerenciar agentes, atribuir tarefas, trocar informações e interagir com recursos disponibilizados à equipe.
@@ -459,10 +461,10 @@ export function Terms() {
 
       <h2>Marketplace e Materiais Compartilhados</h2>
       <p>
-        O Marketplace do BsiBot permite aos usuários descobrir, instalar e, quando houver suporte, publicar ou
+        O Marketplace do FronBot permite aos usuários descobrir, instalar e, quando houver suporte, publicar ou
         compartilhar Agentes de IA, plugins, habilidades e configurações relacionadas.
       </p>
-      <p>Os materiais do Marketplace podem ser fornecidos pelo BsiBot ou por colaboradores independentes.</p>
+      <p>Os materiais do Marketplace podem ser fornecidos pelo FronBot ou por colaboradores independentes.</p>
       <p>
         Os usuários são responsáveis por analisar a descrição, as instruções, as funcionalidades incluídas e as
         permissões relevantes dos materiais do Marketplace antes de instalá-los ou habilitá-los.
@@ -491,8 +493,8 @@ export function Terms() {
         publicação.
       </p>
       <p>
-        O BsiBot pode rejeitar, restringir ou remover materiais que violem estes Termos, infrinjam direitos de terceiros
-        ou sejam ilegais, observados os requisitos legais aplicáveis.
+        O FronBot pode rejeitar, restringir ou remover materiais que violem estes Termos, infrinjam direitos de
+        terceiros ou sejam ilegais, observados os requisitos legais aplicáveis.
       </p>
       <p>
         Quando exigido pela lei aplicável, os usuários afetados serão informados dos motivos das restrições impostas ao
@@ -501,11 +503,11 @@ export function Terms() {
 
       <h3>Denúncia de Conteúdo Ilegal</h3>
       <p>
-        Usuários e terceiros podem denunciar materiais publicamente disponíveis no Marketplace do BsiBot que considerem
+        Usuários e terceiros podem denunciar materiais publicamente disponíveis no Marketplace do FronBot que considerem
         ilegais, incluindo materiais que supostamente infrinjam direitos de propriedade intelectual ou outros direitos
         protegidos por lei.
       </p>
-      <p>As denúncias podem ser enviadas por meio do mecanismo eletrônico de denúncia designado pelo BsiBot.</p>
+      <p>As denúncias podem ser enviadas por meio do mecanismo eletrônico de denúncia designado pelo FronBot.</p>
       <p>
         A denúncia deve conter informações suficientes para identificar e avaliar o material supostamente ilegal,
         incluindo:
@@ -523,38 +525,38 @@ export function Terms() {
         </li>
       </ul>
       <p>
-        O BsiBot avaliará as denúncias de forma tempestiva, diligente, objetiva e não arbitrária, levando em conta as
+        O FronBot avaliará as denúncias de forma tempestiva, diligente, objetiva e não arbitrária, levando em conta as
         informações fornecidas e os requisitos legais aplicáveis.
       </p>
       <p>O envio de uma denúncia não resulta automaticamente na remoção do material denunciado.</p>
       <p>
-        Quando apropriado, o BsiBot pode remover materiais ilegais ou materiais que violem estes Termos, ou restringir o
-        acesso a eles.
+        Quando apropriado, o FronBot pode remover materiais ilegais ou materiais que violem estes Termos, ou restringir
+        o acesso a eles.
       </p>
       <p>
-        Quando forem fornecidos dados de contato eletrônico, o BsiBot confirmará o recebimento da denúncia e informará a
-        decisão à pessoa ou entidade denunciante sem demora injustificada, incluindo informações sobre os meios de
+        Quando forem fornecidos dados de contato eletrônico, o FronBot confirmará o recebimento da denúncia e informará
+        a decisão à pessoa ou entidade denunciante sem demora injustificada, incluindo informações sobre os meios de
         recurso disponíveis, conforme exigido pela lei aplicável.
       </p>
       <p>
-        Quando o BsiBot remover ou restringir materiais, os Usuários afetados receberão informações sobre os motivos da
+        Quando o FronBot remover ou restringir materiais, os Usuários afetados receberão informações sobre os motivos da
         decisão e os meios disponíveis para contestá-la, quando exigido pela lei aplicável.
       </p>
       <p>
-        O BsiBot cumprirá os requisitos aplicáveis do Regulamento (UE) 2022/2065 (Regulamento dos Serviços Digitais),
+        O FronBot cumprirá os requisitos aplicáveis do Regulamento (UE) 2022/2065 (Regulamento dos Serviços Digitais),
         incluindo os relativos a mecanismos de notificação e ação, moderação de conteúdo, exposição de motivos e vias de
         recurso disponíveis.
       </p>
 
       <h2>Uso Local, Auto-Hospedagem e Servidores Hospedados</h2>
       <p>
-        O BsiBot pode funcionar nos próprios dispositivos dos usuários, em servidores gerenciados de forma independente
-        ou em ambientes de servidor opcionais fornecidos pelo BsiBot.
+        O FronBot pode funcionar nos próprios dispositivos dos usuários, em servidores gerenciados de forma independente
+        ou em ambientes de servidor opcionais fornecidos pelo FronBot.
       </p>
 
       <h3>Ambientes Locais e Auto-Hospedados</h3>
       <p>
-        Quando os usuários operam o BsiBot em seus próprios dispositivos ou infraestrutura, eles são responsáveis por
+        Quando os usuários operam o FronBot em seus próprios dispositivos ou infraestrutura, eles são responsáveis por
         garantir que o respectivo ambiente esteja adequadamente configurado e mantido.
       </p>
       <p>
@@ -566,13 +568,13 @@ export function Terms() {
         configuração do usuário.
       </p>
 
-      <h3>Servidores Hospedados do BsiBot</h3>
+      <h3>Servidores Hospedados do FronBot</h3>
       <p>
-        O BsiBot oferece serviços opcionais de servidor hospedado que fornecem um ambiente no qual os usuários podem
+        O FronBot oferece serviços opcionais de servidor hospedado que fornecem um ambiente no qual os usuários podem
         operar Agentes de IA e colaborar com membros autorizados da equipe.
       </p>
       <p>
-        Os Serviços de Servidor Hospedado destinam-se exclusivamente à hospedagem e à operação do aplicativo BsiBot e
+        Os Serviços de Servidor Hospedado destinam-se exclusivamente à hospedagem e à operação do aplicativo FronBot e
         não oferecem hospedagem de servidor de uso geral.
       </p>
       <p>
@@ -601,23 +603,23 @@ export function Terms() {
         quaisquer limitações técnicas ou legais descritas na <Link to="/privacy-policy">Política de Privacidade</Link>.
       </p>
       <p>
-        Quando o BsiBot fornecer arranjos de hospedagem acordados individualmente ou outros serviços empresariais,
+        Quando o FronBot fornecer arranjos de hospedagem acordados individualmente ou outros serviços empresariais,
         poderão aplicar-se termos contratuais adicionais.
       </p>
 
       <h2>Taxas, Assinaturas e Pagamentos</h2>
       <p>
-        Determinados Serviços do BsiBot, incluindo as Licenças Comerciais e os Serviços de Servidor Hospedado, estão
+        Determinados Serviços do FronBot, incluindo as Licenças Comerciais e os Serviços de Servidor Hospedado, estão
         disponíveis mediante assinatura paga. Os Créditos são comprados com pagamentos únicos, conforme descrito em
-        "Créditos BsiBot".
+        "Créditos FronBot".
       </p>
       <p>
         As taxas aplicáveis, os períodos de cobrança, as características dos planos e quaisquer encargos adicionais são
-        apresentados na página <Link to="/pricing">Preços do BsiBot</Link> e durante o processo de compra.
+        apresentados na página <Link to="/pricing">Preços do FronBot</Link> e durante o processo de compra.
       </p>
       <p>
         As Licenças Comerciais são cobradas de acordo com o número de Assentos adquiridos e o período de cobrança
-        aplicável, em conformidade com o Contrato de Licença Comercial do BsiBot. Os Serviços de Servidor Hospedado são
+        aplicável, em conformidade com o Contrato de Licença Comercial do FronBot. Os Serviços de Servidor Hospedado são
         cobrados separadamente, de acordo com o plano de hospedagem selecionado.
       </p>
       <p>
@@ -667,7 +669,7 @@ export function Terms() {
         disponíveis para resolvê-lo.
       </p>
       <p>
-        Em caso de alteração nos preços das assinaturas, o BsiBot informará o Usuário com antecedência suficiente em
+        Em caso de alteração nos preços das assinaturas, o FronBot informará o Usuário com antecedência suficiente em
         relação ao próximo período de cobrança, permitindo que o Usuário aceite as novas condições de preço ou cancele a
         assinatura. Nenhuma alteração de preço afetará um período de assinatura que já tenha sido pago. Se o Usuário não
         aceitar o novo preço, a assinatura terminará no fim do período de cobrança pago.
@@ -675,7 +677,7 @@ export function Terms() {
       <p>
         Em caso de cobrança incorreta de uma taxa, o Usuário pode enviar um pedido de reembolso usando os dados de
         contato fornecidos nestes Termos, incluindo o endereço de e-mail associado à sua conta, a data do pagamento e
-        uma breve descrição do problema. O BsiBot responderá ao pedido em até 14 dias do recebimento.
+        uma breve descrição do problema. O FronBot responderá ao pedido em até 14 dias do recebimento.
       </p>
 
       <h3>Encerramento da Assinatura de Servidor Hospedado</h3>
@@ -724,15 +726,15 @@ export function Terms() {
         Servidor Hospedado.
       </p>
       <p>
-        O encerramento de uma assinatura de Servidor Hospedado não encerra automaticamente a conta BsiBot do Usuário nem
-        quaisquer contratos separados com prestadores de serviços terceiros.
+        O encerramento de uma assinatura de Servidor Hospedado não encerra automaticamente a conta FronBot do Usuário
+        nem quaisquer contratos separados com prestadores de serviços terceiros.
       </p>
 
       <h2>Direito de Arrependimento do Consumidor</h2>
       <p>Nada nestes Termos limita ou exclui quaisquer direitos obrigatórios relativos à desistência de um contrato.</p>
       <p>
         Se você enviar um pedido de reembolso por e-mail para <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> em
-        até 2 horas após a conclusão da sua compra, o BsiBot oferece um reembolso de 90% do valor pago, retendo os 10%
+        até 2 horas após a conclusão da sua compra, o FronBot oferece um reembolso de 90% do valor pago, retendo os 10%
         restantes como taxa administrativa de processamento, desde que isso não limite os seus direitos legais
         obrigatórios. Esta oferta não se aplica aos Créditos.
       </p>
@@ -740,11 +742,11 @@ export function Terms() {
         Se você for um consumidor residente na União Europeia, no Reino Unido ou na Turquia e exercer o seu direito
         legal de arrependimento em até 14 dias após celebrar um contrato de assinatura, você terá direito a um reembolso
         de acordo com a lei aplicável. Quando a prestação dos Serviços tiver começado a seu pedido expresso durante o
-        prazo de arrependimento, o BsiBot poderá deduzir um valor proporcional aos Serviços já prestados, observados os
+        prazo de arrependimento, o FronBot poderá deduzir um valor proporcional aos Serviços já prestados, observados os
         requisitos legais aplicáveis.
       </p>
       <p>
-        Para exercer o direito de arrependimento, o Usuário elegível deve informar o BsiBot de sua decisão por meio de
+        Para exercer o direito de arrependimento, o Usuário elegível deve informar o FronBot de sua decisão por meio de
         uma declaração inequívoca enviada para <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
       </p>
       <p>
@@ -752,9 +754,9 @@ export function Terms() {
         e a respectiva compra.
       </p>
       <p>
-        Quando um arrependimento válido for exercido, o BsiBot reembolsará os pagamentos devidos segundo a lei aplicável
-        sem demora injustificada e, quando se aplicar o prazo legal de reembolso de 14 dias, no máximo 14 dias após o
-        recebimento da declaração de arrependimento.
+        Quando um arrependimento válido for exercido, o FronBot reembolsará os pagamentos devidos segundo a lei
+        aplicável sem demora injustificada e, quando se aplicar o prazo legal de reembolso de 14 dias, no máximo 14 dias
+        após o recebimento da declaração de arrependimento.
       </p>
       <p>
         O reembolso será feito usando o método de pagamento original, salvo se o Usuário concordar expressamente com
@@ -770,7 +772,7 @@ export function Terms() {
         Sempre que possível, a reclamação deve incluir informações suficientes para identificar o respectivo Serviço ou
         conta, uma descrição do problema e a solução solicitada.
       </p>
-      <p>O BsiBot analisará as reclamações e fornecerá uma resposta de acordo com a lei aplicável.</p>
+      <p>O FronBot analisará as reclamações e fornecerá uma resposta de acordo com a lei aplicável.</p>
       <p>
         As reclamações apresentadas por consumidores serão respondidas em até 14 dias do recebimento, salvo se a lei
         aplicável estabelecer um prazo diferente.
@@ -780,7 +782,7 @@ export function Terms() {
 
       <h2>Suspensão e Encerramento do Acesso</h2>
       <p>
-        O BsiBot pode suspender, restringir ou encerrar o acesso à Plataforma ou a determinados Serviços quando for
+        O FronBot pode suspender, restringir ou encerrar o acesso à Plataforma ou a determinados Serviços quando for
         razoavelmente necessário em relação a:
       </p>
       <ul>
@@ -798,7 +800,7 @@ export function Terms() {
       </ul>
       <p>Quaisquer medidas adotadas serão adequadas e proporcionais às circunstâncias, observada a lei aplicável.</p>
       <p>
-        Quando exigido por lei, o BsiBot fornecerá ao usuário afetado informações sobre os motivos da restrição e sobre
+        Quando exigido por lei, o FronBot fornecerá ao usuário afetado informações sobre os motivos da restrição e sobre
         quaisquer vias de recurso disponíveis.
       </p>
       <p>
@@ -817,12 +819,12 @@ export function Terms() {
 
       <h2>Disponibilidade dos Serviços e Limitações de Responsabilidade</h2>
       <p>
-        O BsiBot busca fornecer Serviços funcionais e confiáveis. No entanto, a disponibilidade e o desempenho da
+        O FronBot busca fornecer Serviços funcionais e confiáveis. No entanto, a disponibilidade e o desempenho da
         Plataforma podem depender de condições técnicas, configurações de software, conectividade de rede, serviços de
         terceiros e outros fatores.
       </p>
       <p>
-        O BsiBot não garante que todas as funcionalidades operarão sem interrupção nem que os Agentes de IA concluirão
+        O FronBot não garante que todas as funcionalidades operarão sem interrupção nem que os Agentes de IA concluirão
         com êxito todas as tarefas solicitadas.
       </p>
       <p>
@@ -835,13 +837,13 @@ export function Terms() {
         independente, o desempenho e a disponibilidade deles permanecem sujeitos às condições que regem esses serviços.
       </p>
       <p>
-        A responsabilidade do BsiBot pelo cumprimento de suas próprias obrigações contratuais é determinada de acordo
+        A responsabilidade do FronBot pelo cumprimento de suas próprias obrigações contratuais é determinada de acordo
         com a lei aplicável.
       </p>
       <p>
-        Na medida permitida pela lei aplicável, o BsiBot não é responsável por perdas resultantes exclusivamente de
+        Na medida permitida pela lei aplicável, o FronBot não é responsável por perdas resultantes exclusivamente de
         instruções ilegais ou não autorizadas de usuários, de infraestrutura gerenciada de forma independente ou de
-        circunstâncias atribuíveis unicamente a serviços externos fora do controle razoável do BsiBot.
+        circunstâncias atribuíveis unicamente a serviços externos fora do controle razoável do FronBot.
       </p>
       <p>Nada nestes Termos exclui ou limita responsabilidade que não possa ser legalmente excluída ou restringida.</p>
       <p>
@@ -852,7 +854,7 @@ export function Terms() {
       <h2>Privacidade e Proteção de Dados</h2>
       <p>
         Os dados pessoais tratados em conexão com os Serviços são tratados de acordo com a{" "}
-        <Link to="/privacy-policy">Política de Privacidade do BsiBot</Link>, disponível no site oficial do BsiBot.
+        <Link to="/privacy-policy">Política de Privacidade do FronBot</Link>, disponível no site oficial do FronBot.
       </p>
       <p>
         Quando exigido, o tratamento de dados pessoais em nome de um cliente é adicionalmente regido por um{" "}
@@ -881,20 +883,17 @@ export function Terms() {
         controle de exportação, sanções ou conformidade comercial.
       </p>
       <p>
-        O BsiBot pode suspender, restringir ou encerrar o acesso à Plataforma ou aos Serviços quando acreditar
+        O FronBot pode suspender, restringir ou encerrar o acesso à Plataforma ou aos Serviços quando acreditar
         razoavelmente que a continuidade do acesso ou do uso pode violar leis aplicáveis de controle de exportação,
         sanções ou conformidade comercial.
       </p>
 
       <h2>Lei Aplicável</h2>
-      <p>
-        Estes Termos serão regidos e interpretados de acordo com as leis da Polônia, excluídas as suas regras de
-        conflito de leis.
-      </p>
+      <p>Estes Termos serão regidos e interpretados de acordo com as leis da República Federativa do Brasil.</p>
       <p>
         Se você estiver agindo no exercício de uma atividade empresarial ou profissional, qualquer disputa decorrente
         destes Termos, da Plataforma ou dos Serviços, ou relacionada a eles, estará sujeita à jurisdição exclusiva dos
-        tribunais competentes da Polônia.
+        tribunais da Comarca de Venâncio Aires/RS, Brasil.
       </p>
       <p>
         Se você for um consumidor, nada nestes Termos limita ou exclui quaisquer direitos ou proteções obrigatórios
@@ -903,9 +902,9 @@ export function Terms() {
       </p>
 
       <h2>Alterações dos Termos</h2>
-      <p>O BsiBot pode introduzir melhorias, atualizações e novas funcionalidades na Plataforma e nos Serviços.</p>
+      <p>O FronBot pode introduzir melhorias, atualizações e novas funcionalidades na Plataforma e nos Serviços.</p>
       <p>
-        O BsiBot pode alterar estes Termos para refletir mudanças nas leis aplicáveis, nos requisitos de segurança, nas
+        O FronBot pode alterar estes Termos para refletir mudanças nas leis aplicáveis, nos requisitos de segurança, nas
         práticas operacionais ou a introdução e o desenvolvimento de funcionalidades.
       </p>
       <p>
@@ -916,21 +915,21 @@ export function Terms() {
       <p>
         Se você não concordar com os Termos alterados, poderá deixar de usar a Plataforma e os Serviços. Se você detiver
         uma Licença Comercial, poderá rescindir o seu contrato de licença de acordo com o Contrato de Licença Comercial
-        do BsiBot e com a lei aplicável.
+        do FronBot e com a lei aplicável.
       </p>
       <p>
         As alterações nas Licenças Comerciais, incluindo taxas de licença, formas de cobrança e condições de
-        licenciamento, são regidas pelo Contrato de Licença Comercial do BsiBot, um documento separado.
+        licenciamento, são regidas pelo Contrato de Licença Comercial do FronBot, um documento separado.
       </p>
 
       <h2>Disposições Gerais</h2>
-      <p>Estes Termos regem o acesso e o uso da Plataforma BsiBot e dos Serviços fornecidos nos seus termos.</p>
+      <p>Estes Termos regem o acesso e o uso da Plataforma FronBot e dos Serviços fornecidos nos seus termos.</p>
       <p>
         Os direitos de usar, modificar ou distribuir o Software são regidos pela licença de software aplicável à versão
-        em questão e, quando aplicável, pelo Contrato de Licença Comercial do BsiBot, um documento separado.
+        em questão e, quando aplicável, pelo Contrato de Licença Comercial do FronBot, um documento separado.
       </p>
       <p>
-        As Licenças Comerciais são regidas pelo Contrato de Licença Comercial do BsiBot e pelo respectivo Pedido. Os
+        As Licenças Comerciais são regidas pelo Contrato de Licença Comercial do FronBot e pelo respectivo Pedido. Os
         Serviços de Servidor Hospedado são regidos pelas disposições aplicáveis destes Termos, salvo se se aplicarem
         termos acordados separadamente.
       </p>
@@ -953,17 +952,13 @@ export function Terms() {
       </p>
 
       <h2>Seus Comentários e Dúvidas</h2>
-      <p>A Plataforma é operada pelo BsiBot:</p>
+      <p>A Plataforma é operada pelo FronBot:</p>
       <p>
-        Synthetify Labs sp. z o.o.
+        BSI Becker Sistemas de Informática
         <br />
-        KRS 0000895882
+        CNPJ 43.685.169/0001-35
         <br />
-        NIP 6812085952.
-        <br />
-        Trzebunia 513, 32-438 Trzebunia, Polônia
-        <br />
-        +48 515901078
+        Rua Sete de Setembro, sala 102, Centro, Venâncio Aires/RS, CEP 95800-000, Brasil
       </p>
       <p>
         Todas as consultas, opiniões, comentários, solicitações de suporte técnico e outras comunicações relativas à

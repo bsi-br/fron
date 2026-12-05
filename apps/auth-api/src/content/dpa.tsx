@@ -5,26 +5,26 @@ export function Dpa() {
     <>
       <p>
         Este Acordo de Tratamento de Dados ("DPA") é parte integrante dos{" "}
-        <Link to="/terms">Termos e Condições do BsiBot</Link> ou de qualquer outro contrato aplicável (o "Contrato")
-        entre a Synthetify Labs sp. z o.o., que opera como BsiBot (o "Operador"), e o cliente que aceita o Contrato (o
-        "Controlador").
+        <Link to="/terms">Termos e Condições do FronBot</Link> ou de qualquer outro contrato aplicável (o "Contrato")
+        entre a BSI Becker Sistemas de Informática, CNPJ 43.685.169/0001-35, que opera como FronBot (o "Operador"), e o
+        cliente que aceita o Contrato (o "Controlador").
       </p>
       <p>
-        Este DPA se aplica quando o BsiBot Trata Dados Pessoais em nome do Controlador em conexão com a prestação dos
-        Serviços, em particular os Serviços de Servidor Hospedado do BsiBot.
+        Este DPA se aplica quando o FronBot Trata Dados Pessoais em nome do Controlador em conexão com a prestação dos
+        Serviços, em particular os Serviços de Servidor Hospedado do FronBot.
       </p>
       <p>
-        Este DPA não rege os Dados Pessoais tratados pelo BsiBot como Controlador de Dados independente, incluindo os
+        Este DPA não rege os Dados Pessoais tratados pelo FronBot como Controlador de Dados independente, incluindo os
         Dados Pessoais tratados para administração de contas, autenticação, assinaturas, pagamentos, faturamento e
         outras finalidades independentes descritas na{" "}
-        <Link to="/privacy-policy">Política de Privacidade do BsiBot</Link>.
+        <Link to="/privacy-policy">Política de Privacidade do FronBot</Link>.
       </p>
       <p>
-        Quando o Controlador usa o BsiBot exclusivamente em seus próprios dispositivos ou em infraestrutura gerenciada
-        de forma independente, e o BsiBot não Trata Dados Pessoais em nome do Controlador, este DPA não se aplica a esse
-        Tratamento gerenciado de forma independente.
+        Quando o Controlador usa o FronBot exclusivamente em seus próprios dispositivos ou em infraestrutura gerenciada
+        de forma independente, e o FronBot não Trata Dados Pessoais em nome do Controlador, este DPA não se aplica a
+        esse Tratamento gerenciado de forma independente.
       </p>
-      <p>Este DPA entra em vigor com a aceitação dos Termos e Condições do BsiBot pelo Controlador.</p>
+      <p>Este DPA entra em vigor com a aceitação dos Termos e Condições do FronBot pelo Controlador.</p>
 
       <h2>§ 1</h2>
       <p>
@@ -33,7 +33,7 @@ export function Dpa() {
       </p>
       <ul>
         <li>
-          <strong>"Contrato"</strong> significa os Termos e Condições do BsiBot ou qualquer outro contrato celebrado
+          <strong>"Contrato"</strong> significa os Termos e Condições do FronBot ou qualquer outro contrato celebrado
           entre as Partes que reja a prestação e o uso dos Serviços aos quais este DPA se refere.
         </li>
         <li>
@@ -42,8 +42,8 @@ export function Dpa() {
           termos deste DPA.
         </li>
         <li>
-          <strong>"Operador"</strong> significa a Synthetify Labs sp. z o.o., que opera sob o nome BsiBot, na medida em
-          que Trata Dados Pessoais em nome do Controlador nos termos deste DPA.
+          <strong>"Operador"</strong> significa a BSI Becker Sistemas de Informática, que opera sob o nome FronBot, na
+          medida em que Trata Dados Pessoais em nome do Controlador nos termos deste DPA.
         </li>
         <li>
           <strong>"Dados Pessoais"</strong> significa qualquer informação relativa a uma pessoa natural identificada ou
@@ -69,16 +69,16 @@ export function Dpa() {
         <li>
           <strong>"Dados do Cliente"</strong> significa informações, conteúdos, arquivos e outros materiais enviados,
           criados, carregados, importados, conectados ou de outra forma disponibilizados pelo Controlador ou em seu nome
-          por meio dos Serviços, na medida em que sejam Tratados pelo BsiBot em nome do Controlador.
+          por meio dos Serviços, na medida em que sejam Tratados pelo FronBot em nome do Controlador.
         </li>
         <li>
-          <strong>"Serviços"</strong> significa os serviços prestados pelo BsiBot nos termos do Contrato, em particular
+          <strong>"Serviços"</strong> significa os serviços prestados pelo FronBot nos termos do Contrato, em particular
           os Serviços de Servidor Hospedado, na medida em que envolvam o Tratamento de Dados Pessoais em nome do
           Controlador.
         </li>
         <li>
           <strong>"Serviços de Servidor Hospedado"</strong> significa os serviços opcionais de hospedagem prestados pelo
-          BsiBot que permitem ao Controlador operar o aplicativo BsiBot e armazenar e Tratar Dados do Cliente em
+          FronBot que permitem ao Controlador operar o aplicativo FronBot e armazenar e Tratar Dados do Cliente em
           ambientes de servidor hospedado.
         </li>
         <li>
@@ -88,7 +88,7 @@ export function Dpa() {
           GDPR.
         </li>
         <li>
-          <strong>"Suboperador"</strong> significa qualquer Operador terceiro contratado pelo BsiBot para Tratar Dados
+          <strong>"Suboperador"</strong> significa qualquer Operador terceiro contratado pelo FronBot para Tratar Dados
           Pessoais em nome do Controlador em conexão com a prestação dos Serviços.
         </li>
       </ul>
@@ -96,11 +96,11 @@ export function Dpa() {
       <h2>§ 2</h2>
       <ol>
         <li>
-          Quando o BsiBot Trata Dados Pessoais em nome do Controlador, o Controlador atua como Controlador e o BsiBot
+          Quando o FronBot Trata Dados Pessoais em nome do Controlador, o Controlador atua como Controlador e o FronBot
           atua como Operador.
         </li>
         <li>
-          O Controlador determina as finalidades e os meios essenciais do Tratamento, enquanto o BsiBot realiza o
+          O Controlador determina as finalidades e os meios essenciais do Tratamento, enquanto o FronBot realiza o
           Tratamento de acordo com instruções documentadas e com as Leis de Proteção de Dados aplicáveis.
         </li>
         <li>Cada Parte cumprirá suas respectivas obrigações nos termos das Leis de Proteção de Dados aplicáveis.</li>
@@ -129,7 +129,7 @@ export function Dpa() {
       <h2>§ 4</h2>
       <ol>
         <li>
-          As categorias de Dados Pessoais Tratados pelo BsiBot em nome do Controlador dependem do uso que o Controlador
+          As categorias de Dados Pessoais Tratados pelo FronBot em nome do Controlador dependem do uso que o Controlador
           faz dos Serviços, em particular dos Serviços de Servidor Hospedado, e das informações enviadas, criadas,
           carregadas, importadas, conectadas ou de outra forma disponibilizadas pelo Controlador ou por seus usuários
           autorizados.
@@ -172,7 +172,7 @@ export function Dpa() {
           tarefas executadas por seus Agentes de IA.
         </li>
         <li>
-          O BsiBot não exige que os Dados do Cliente contenham qualquer categoria específica de Dados Pessoais. O
+          O FronBot não exige que os Dados do Cliente contenham qualquer categoria específica de Dados Pessoais. O
           Controlador continua responsável por determinar quais Dados Pessoais são disponibilizados por meio dos
           Serviços, por agir com a devida cautela ao divulgar Dados Pessoais sensíveis e por garantir que esse
           Tratamento esteja em conformidade com as Leis de Proteção de Dados aplicáveis.
@@ -215,7 +215,7 @@ export function Dpa() {
       <h2>§ 6</h2>
       <ol>
         <li>
-          O BsiBot Trata Dados Pessoais em nome do Controlador unicamente com a finalidade de prestar os Serviços
+          O FronBot Trata Dados Pessoais em nome do Controlador unicamente com a finalidade de prestar os Serviços
           abrangidos por este DPA.
         </li>
         <li>
@@ -259,7 +259,7 @@ export function Dpa() {
           </ul>
         </li>
         <li>
-          O BsiBot não Tratará os Dados Pessoais confiados pelo Controlador para finalidades não relacionadas à
+          O FronBot não Tratará os Dados Pessoais confiados pelo Controlador para finalidades não relacionadas à
           prestação dos Serviços ou fora do escopo das instruções documentadas do Controlador, salvo quando exigido pela
           lei aplicável.
         </li>
@@ -343,16 +343,17 @@ export function Dpa() {
         <li>
           O Controlador reconhece e autoriza a contratação da Dedale AI, Corp. (que opera como Boat) como Suboperador
           para a prestação dos Serviços de Servidor Hospedado. A Boat fornece a infraestrutura em nuvem usada para
-          hospedar os ambientes de servidor do BsiBot e armazenar e Tratar os Dados do Cliente associados. O Controlador
-          também reconhece e autoriza a contratação da Leaseweb Netherlands B.V. e da Leaseweb USA, Inc. (em conjunto,
-          "Leaseweb") como Suboperadores para a prestação dos Serviços de Servidor Hospedado. A Leaseweb fornece os
-          servidores virtuais nos Países Baixos e nos Estados Unidos que hospedam os ambientes de servidor do BsiBot e
-          armazenam e Tratam os Dados do Cliente associados. O Controlador também reconhece e autoriza a contratação da
-          Backblaze, Inc. como Suboperador para a prestação dos Serviços de Servidor Hospedado. Quando uma assinatura de
-          Servidor Hospedado termina sem reembolso, a Backblaze armazena um arquivo criptografado dos Dados do Cliente
-          associados em sua região da União Europeia até que o arquivo seja excluído de acordo com o § 11. O arquivo é
-          criptografado antes de ser transferido para a Backblaze, e a Backblaze não recebe a chave. Quaisquer inclusões
-          ou substituições de Suboperadores estarão sujeitas aos requisitos estabelecidos no parágrafo 4 acima.
+          hospedar os ambientes de servidor do FronBot e armazenar e Tratar os Dados do Cliente associados. O
+          Controlador também reconhece e autoriza a contratação da Leaseweb Netherlands B.V. e da Leaseweb USA, Inc. (em
+          conjunto, "Leaseweb") como Suboperadores para a prestação dos Serviços de Servidor Hospedado. A Leaseweb
+          fornece os servidores virtuais nos Países Baixos e nos Estados Unidos que hospedam os ambientes de servidor do
+          FronBot e armazenam e Tratam os Dados do Cliente associados. O Controlador também reconhece e autoriza a
+          contratação da Backblaze, Inc. como Suboperador para a prestação dos Serviços de Servidor Hospedado. Quando
+          uma assinatura de Servidor Hospedado termina sem reembolso, a Backblaze armazena um arquivo criptografado dos
+          Dados do Cliente associados em sua região da União Europeia até que o arquivo seja excluído de acordo com o §
+          11. O arquivo é criptografado antes de ser transferido para a Backblaze, e a Backblaze não recebe a chave.
+          Quaisquer inclusões ou substituições de Suboperadores estarão sujeitas aos requisitos estabelecidos no
+          parágrafo 4 acima.
         </li>
       </ol>
 
@@ -394,7 +395,7 @@ export function Dpa() {
         <li>
           Os Dados Pessoais armazenados nos próprios dispositivos do Controlador ou em infraestrutura gerenciada de
           forma independente permanecem sob o controle do Controlador e não são excluídos automaticamente com a rescisão
-          do Contrato ou a exclusão de uma conta BsiBot.
+          do Contrato ou a exclusão de uma conta FronBot.
         </li>
         <li>
           O Operador disponibilizará ao Controlador todas as informações necessárias para demonstrar o cumprimento de
@@ -447,8 +448,8 @@ export function Dpa() {
         </li>
         <li>
           Quaisquer questões não regidas expressamente por este DPA estarão sujeitas às disposições aplicáveis da lei
-          polonesa, incluindo o Código Civil polonês, sem prejuízo das disposições obrigatórias das Leis de Proteção de
-          Dados aplicáveis.
+          brasileira, incluindo o Código Civil e a Lei Geral de Proteção de Dados Pessoais (LGPD), sem prejuízo das
+          disposições obrigatórias das Leis de Proteção de Dados aplicáveis.
         </li>
         <li>
           Quaisquer referências neste DPA a leis e regulamentos aplicáveis serão interpretadas como incluindo quaisquer
