@@ -1,0 +1,8 @@
+[Unit]
+Description=Update BsiBot instance %i
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/bsibot-docker/instances/bsibot-instance update-request %i
+TimeoutStartSec=45min

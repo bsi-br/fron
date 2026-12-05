@@ -1,0 +1,24 @@
+{
+  "name": "@bsibot/i18n",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./format": "./src/format.ts",
+    "./languages": "./src/languages.ts",
+    "./marketplace-plugin-text-keys": "./src/marketplace-plugin-text-keys.ts",
+    "./mobile": "./src/mobile.ts",
+    "./source": "./src/source-text.ts"
+  },
+  "scripts": {
+    "typecheck": "bun ../../scripts/type-checker.ts --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@bsibot/contracts": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

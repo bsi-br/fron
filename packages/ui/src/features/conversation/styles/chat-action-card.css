@@ -1,0 +1,112 @@
+.chat-action-card :is(button, input, textarea):focus-visible {
+  outline: 0;
+}
+
+.chat-action-card .ui-button:focus-visible {
+  box-shadow: 0 0 0 1px var(--bsibot-text-muted);
+}
+
+.chat-action-card.conversation-interaction-card {
+  min-width: min(100%, 320px);
+}
+
+.chat-action-card {
+  display: grid;
+  width: fit-content;
+  max-width: min(100%, 520px);
+  gap: var(--bsibot-space-3);
+}
+
+.chat-action-card-header {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: var(--bsibot-space-2);
+}
+
+.chat-action-card-icon {
+  display: inline-flex;
+  width: var(--bsibot-control-md);
+  height: var(--bsibot-control-md);
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--bsibot-radius-pill);
+  background: var(--bsibot-accent);
+  color: var(--bsibot-text-on-accent);
+}
+
+.chat-action-card-icon svg {
+  width: var(--bsibot-icon-md);
+  height: var(--bsibot-icon-md);
+}
+
+.chat-action-card-heading {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+}
+
+.chat-action-card-eyebrow {
+  color: var(--bsibot-text-muted);
+  font-size: var(--bsibot-text-sm);
+  line-height: var(--bsibot-leading-sm);
+}
+
+.chat-action-card-title {
+  overflow: hidden;
+  margin: 0;
+  color: var(--bsibot-text-primary);
+  font-size: var(--bsibot-text-lg);
+  font-weight: var(--bsibot-weight-medium);
+  line-height: var(--bsibot-leading-lg);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chat-action-card-open svg {
+  width: var(--bsibot-icon-sm);
+  height: var(--bsibot-icon-sm);
+}
+
+.chat-action-card-footer {
+  display: flex;
+  min-height: var(--bsibot-leading-md);
+  align-items: center;
+  color: var(--bsibot-text-muted);
+  font-size: var(--bsibot-text-md);
+  line-height: var(--bsibot-leading-md);
+}
+
+.chat-action-card-footer-empty {
+  min-height: 0;
+  margin-top: calc(-1 * var(--bsibot-space-3));
+}
+
+.chat-action-card-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bsibot-space-1-5);
+}
+
+.chat-action-card-status svg {
+  width: var(--bsibot-icon-sm);
+  height: var(--bsibot-icon-sm);
+}
+
+.chat-action-card-footer-action {
+  margin-inline-start: auto;
+}
+
+.chat-action-card-error {
+  color: var(--bsibot-danger-text);
+}
+
+.chat-action-card-removed .chat-action-card-title {
+  color: var(--bsibot-text-muted);
+  text-decoration: line-through;
+}
+
+:dir(rtl) .chat-action-card-open svg[class~="lucide-chevron-right"] {
+  transform: scaleX(-1);
+}

@@ -1,0 +1,119 @@
+.backup-model-logo {
+  display: inline-flex;
+  width: var(--bsibot-icon-md);
+  height: var(--bsibot-icon-md);
+  flex: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.backup-model-logo svg {
+  width: var(--bsibot-icon-sm);
+  height: var(--bsibot-icon-sm);
+  overflow: visible;
+  fill: var(--bsibot-provider-current);
+}
+
+.backup-model-option {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: var(--bsibot-space-2);
+}
+
+.backup-models-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bsibot-space-4);
+}
+
+.backup-models-intro {
+  margin: 0;
+  padding-inline: var(--bsibot-space-1);
+}
+
+.backup-models-empty {
+  margin: 0;
+  padding: var(--bsibot-space-2) var(--bsibot-space-3);
+}
+
+.backup-models-list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.backup-models-row {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  gap: var(--bsibot-space-2);
+  padding-block: var(--bsibot-space-1);
+  padding-inline: var(--bsibot-space-3) var(--bsibot-space-2);
+}
+
+.backup-models-number {
+  width: var(--bsibot-icon-sm);
+  flex: none;
+  color: var(--bsibot-text-muted);
+  font-size: var(--bsibot-text-sm);
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.backup-models-text {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.backup-models-name {
+  color: var(--bsibot-text-primary);
+  font-size: var(--bsibot-text-sm);
+  line-height: var(--bsibot-leading-sm);
+  overflow-wrap: anywhere;
+}
+
+.backup-models-state {
+  color: var(--bsibot-text-muted);
+  font-size: var(--bsibot-text-sm);
+  line-height: var(--bsibot-leading-sm);
+}
+
+.backup-models-row:not([data-state="ready"]) .backup-model-logo svg {
+  opacity: 0.44;
+}
+
+.backup-models-row:not([data-state="ready"]) .backup-models-name {
+  color: var(--bsibot-text-muted);
+  text-decoration: line-through;
+}
+
+.backup-models-actions {
+  display: inline-flex;
+  flex: none;
+}
+
+.usage-limit-ask-card {
+  max-width: 560px;
+  margin: var(--bsibot-space-4) 0 0;
+}
+
+.usage-limit-ask-remember {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bsibot-space-2);
+  color: var(--bsibot-text-secondary);
+  font-size: var(--bsibot-text-sm);
+  cursor: pointer;
+}
+
+.usage-limit-ask-error {
+  margin: 0;
+  color: var(--bsibot-danger);
+  font-size: var(--bsibot-text-sm);
+}

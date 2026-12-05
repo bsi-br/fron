@@ -1,0 +1,44 @@
+import { installPointerFocusGuard } from "@bsibot/ui/pointer-focus";
+import { render } from "@solidjs/web";
+import "katex/contrib/copy-tex";
+import "./selection-copy";
+import { App } from "./App";
+import { startActionSounds } from "./action-sounds";
+import { syncAppearance } from "./appearance-choice";
+import "./dev-worktree";
+import { createRemoteChatContent, RemoteChatContentProvider } from "./features/servers/remote-chat-content";
+import { WindowBackdropBubbles } from "./features/window/backdrop-bubbles";
+import { readChatWindowTarget } from "./features/window/chat-window";
+import { migrateLegacyStorageKeys } from "./legacy-storage";
+import { syncLogoColor } from "./logo-color";
+import { startRendererTiming } from "./renderer-timing";
+import "./styles.css";
+
+const root = document.getElementById("root");
+
+if (!root) {
+  throw new Error("Renderer root element was not found.");
+}
+
+performance.mark("bsibot:renderer-start");
+if (__BSIBOT_PERF_PROBES__) {
+  const { installRendererPerfProbes } = await import("./perf-probes");
+  installRendererPerfProbes();
+}
+installPointerFocusGuard();
+migrateLegacyStorageKeys();
+syncAppearance({ windowGlass: true });
+syncLogoColor();
+startActionSounds();
+startRendererTiming();
+
+render(
+  () => (
+    <RemoteChatContentProvider value={createRemoteChatContent(window.bsibot.hostAdmin)}>
+      <WindowBackdropBubbles>
+        <App chatWindow={readChatWindowTarget(window.location.search)} />
+      </WindowBackdropBubbles>
+    </RemoteChatContentProvider>
+  ),
+  root,
+);

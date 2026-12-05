@@ -1,0 +1,7 @@
+.schedule-pane {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  background: var(--bsibot-bg-canvas);
+  padding: var(--bsibot-space-4) var(--bsibot-space-6) var(--bsibot-space-6);
+}

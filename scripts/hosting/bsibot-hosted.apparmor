@@ -1,0 +1,7 @@
+abi <abi/4.0>,
+include <tunables/global>
+
+profile bsibot-hosted /opt/BsiBot/app/bsibot flags=(unconfined) {
+  userns,
+  network,
+}

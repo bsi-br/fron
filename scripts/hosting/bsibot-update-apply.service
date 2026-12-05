@@ -1,0 +1,12 @@
+[Unit]
+Description=Apply a staged BsiBot update
+Before=bsibot.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/opt/BsiBot/hosted/bsibot-hosted-update boot
+TimeoutStartSec=15min
+
+[Install]
+WantedBy=multi-user.target

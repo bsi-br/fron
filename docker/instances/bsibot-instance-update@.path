@@ -1,0 +1,9 @@
+[Unit]
+Description=Update requests of BsiBot instance %i
+
+[Path]
+PathExists=/srv/bsibot/%i/update-requests/update-stage
+PathExists=/srv/bsibot/%i/update-requests/update-install
+
+[Install]
+WantedBy=paths.target

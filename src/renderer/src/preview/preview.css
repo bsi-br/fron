@@ -1,0 +1,92 @@
+@import "../styles.css";
+@source "../";
+
+.bsibot-playground-root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bsibot-bg-canvas);
+}
+
+.bsibot-playground-loading {
+  width: 100%;
+  height: 100%;
+  background: var(--bsibot-bg-canvas);
+}
+
+.bsibot-playground-root .unread-messages-banner {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .bsibot-playground-root .app-frame,
+  .bsibot-playground-root .app-frame-with-server-rail {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 68px minmax(0, 1fr);
+  }
+
+  .bsibot-playground-root .server-rail,
+  .bsibot-playground-root .left-panel-resizer,
+  .bsibot-playground-root .sidebar-topbar,
+  .bsibot-playground-root .sidebar-search-wrap,
+  .bsibot-playground-root .sidebar-list-context-trigger,
+  .bsibot-playground-root .sidebar-chat-group > header {
+    display: none;
+  }
+
+  .bsibot-playground-root .sidebar {
+    grid-column: 1;
+    grid-row: 1;
+    flex-direction: row;
+    border-inline-end: 0;
+    border-bottom: 1px solid var(--bsibot-border);
+  }
+
+  .bsibot-playground-root .agent-list,
+  .bsibot-playground-root .sidebar-compact .agent-list {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    align-items: center;
+    justify-content: center;
+    gap: var(--bsibot-space-1-5);
+    padding: var(--bsibot-space-2) var(--bsibot-space-3);
+  }
+
+  .bsibot-playground-root .agent-list-content,
+  .bsibot-playground-root .sidebar-chat-group,
+  .bsibot-playground-root .sidebar-section-collapse,
+  .bsibot-playground-root .sidebar-section-body {
+    display: flex;
+    align-items: center;
+    gap: var(--bsibot-space-1-5);
+    margin: 0;
+  }
+
+  .bsibot-playground-root .agent-row,
+  .bsibot-playground-root .sidebar-compact .agent-row {
+    --agent-row-avatar-size: 36px;
+    --sidebar-pinned-avatar-size: 36px;
+
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    margin: 0;
+    padding: 6px;
+  }
+
+  .bsibot-playground-root .sidebar-compact .agent-row-avatar {
+    transform: none;
+  }
+
+  .bsibot-playground-root .agent-row-copy {
+    display: none;
+  }
+
+  .bsibot-playground-root .app-frame-panes,
+  .bsibot-playground-root .conversation-panel,
+  .bsibot-playground-root .app-frame-with-server-rail .conversation-panel {
+    grid-column: 1;
+    grid-row: 2;
+  }
+}

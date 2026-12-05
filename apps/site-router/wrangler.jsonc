@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bsibot-site-router",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-18",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "*.bsibot.site/*",
+      "zone_name": "bsibot.site"
+    }
+  ],
+  "vars": {
+    "ACCOUNT_ORIGIN": "https://bot.bsiautomacao.com.br"
+  },
+  "r2_buckets": [
+    {
+      "binding": "SITES",
+      "bucket_name": "bsibot-sites",
+      "preview_bucket_name": "bsibot-sites-test"
+    }
+  ]
+}

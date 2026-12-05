@@ -1,0 +1,125 @@
+:root[data-bsibot-color-scheme="light"] {
+  color-scheme: light;
+
+  --bsibot-bg-canvas: #f5f5f6;
+  --bsibot-bg-canvas-clear: rgba(245, 245, 246, 0);
+  --bsibot-bg-frame: #e8e8eb;
+  --bsibot-bg-sidebar: #f5f5f6;
+  --bsibot-bg-native-sidebar: #f5f5f6;
+  --bsibot-bg-sheet: #ffffff;
+  --bsibot-bg-sheet-inset: #f0f0f2;
+  --bsibot-bg-grouped: #ffffff;
+  --bsibot-text-grouped-secondary: #6b6b70;
+  --bsibot-border-grouped: #e3e3e6;
+  --bsibot-marketplace-detail-bg: #ececee;
+  --bsibot-bg-surface: #ffffff;
+  --bsibot-bg-surface-raised: #fcfcfc;
+  --bsibot-bg-control: #ffffff;
+  --bsibot-bg-control-hover: #f0f0f2;
+  --bsibot-bg-control-active: #e8e8eb;
+  --bsibot-tabs-bar-bg: #ececee;
+  --bsibot-tabs-pill-bg: #ffffff;
+  --bsibot-bg-overlay: rgba(245, 245, 246, 0.92);
+  --bsibot-dialog-overlay: rgba(20, 20, 20, 0.12);
+  --bsibot-dialog-ring: rgba(20, 20, 20, 0.1);
+  --bsibot-bg-glass: rgba(255, 255, 255, 0.76);
+  --bsibot-glass-surface: rgba(20, 20, 20, 0.04);
+  --bsibot-glass-surface-hover: rgba(20, 20, 20, 0.07);
+  --bsibot-glass-border: rgba(20, 20, 20, 0.12);
+  --bsibot-glass-highlight: rgba(255, 255, 255, 0.6);
+  --bsibot-glass-shadow: transparent;
+  --bsibot-scroll-edge-overlay: rgba(245, 245, 246, 0.72);
+
+  --bsibot-border: rgba(20, 20, 20, 0.07);
+  --bsibot-border-strong: rgba(20, 20, 20, 0.1);
+  --bsibot-image-outline: rgba(20, 20, 20, 0.1);
+  --bsibot-hover: rgba(20, 20, 20, 0.05);
+
+  --bsibot-text-primary: #141414;
+  --bsibot-text-secondary: #3a3a3c;
+  --bsibot-text-muted: #6b6b70;
+  --bsibot-text-dim: #8e8e93;
+  --bsibot-text-placeholder: #5c5c61;
+  --bsibot-text-readable: rgba(20, 20, 20, 0.6);
+  --bsibot-settings-text-muted: rgba(20, 20, 20, 0.6);
+
+  --bsibot-surface-light: #1c1c1e;
+  --bsibot-text-on-light: #ffffff;
+  --bsibot-text-muted-on-light: rgba(255, 255, 255, 0.64);
+  --bsibot-text-dim-on-light: rgba(255, 255, 255, 0.4);
+  --bsibot-border-on-light: rgba(255, 255, 255, 0.16);
+
+  --bsibot-accent-hover: #006ad4;
+  --bsibot-accent-text: #0064c8;
+  --bsibot-accent-soft: rgba(0, 124, 247, 0.12);
+  --bsibot-accent-strong: rgba(0, 124, 247, 0.26);
+
+  --bsibot-chart-series-codex: #8e4fc0;
+  --bsibot-chart-series-grok: #16849b;
+  --bsibot-chart-series-extra-1: #c4336b;
+  --bsibot-chart-series-extra-2: #148a61;
+  --bsibot-chart-series-extra-3: #a86f00;
+  --bsibot-chart-series-extra-4: #2f74c9;
+  --bsibot-chart-storage-workspaces: #2f74c9;
+  --bsibot-chart-storage-files: #c64d1d;
+  --bsibot-chart-storage-chats: #148a61;
+  --bsibot-chart-storage-downloads: #6f62d6;
+  --bsibot-chart-storage-runtimes: #a86f00;
+
+  --bsibot-success: #1fa85a;
+  --bsibot-success-text: #187a41;
+  --bsibot-success-soft: rgba(31, 168, 90, 0.12);
+  --bsibot-success-wash: rgba(31, 168, 90, 0.06);
+  --bsibot-warning: #f08a00;
+  --bsibot-warning-text: #9c5200;
+  --bsibot-warning-soft: rgba(240, 138, 0, 0.14);
+  --bsibot-approval-badge-soft: rgba(240, 138, 0, 0.18);
+  --bsibot-danger: #e8222d;
+  --bsibot-danger-hover: #f04a53;
+  --bsibot-danger-text: #c0141d;
+  --bsibot-danger-soft: rgba(232, 34, 45, 0.12);
+  --bsibot-danger-soft-hover: rgba(232, 34, 45, 0.2);
+  --bsibot-danger-focus: rgba(232, 34, 45, 0.36);
+  --bsibot-danger-border: rgba(232, 34, 45, 0.45);
+
+  --bsibot-question-option: #16849b;
+  --bsibot-question-option-soft: rgba(22, 132, 155, 0.12);
+  --bsibot-question-option-hover: rgba(22, 132, 155, 0.18);
+  --bsibot-question-option-pressed: rgba(22, 132, 155, 0.24);
+  --bsibot-question-badge-text: #0f6a7d;
+  --bsibot-question-badge-soft: rgba(22, 132, 155, 0.14);
+  --bsibot-message-badge-text: #0a5fb8;
+  --bsibot-message-badge-soft: rgba(0, 124, 247, 0.12);
+  --bsibot-badge-new: #e0004a;
+  --bsibot-badge-new-soft: rgba(224, 0, 74, 0.12);
+
+  --bsibot-file-blue: #1a66c4;
+  --bsibot-file-blue-soft: rgba(31, 111, 209, 0.12);
+  --bsibot-file-yellow: #9c5200;
+  --bsibot-file-yellow-soft: rgba(240, 138, 0, 0.14);
+  --bsibot-file-orange: #a8521a;
+  --bsibot-file-orange-soft: rgba(181, 90, 31, 0.12);
+  --bsibot-file-teal: #127589;
+  --bsibot-file-teal-soft: rgba(22, 132, 155, 0.12);
+  --bsibot-file-green: #187a41;
+  --bsibot-file-green-soft: rgba(31, 168, 90, 0.12);
+  --bsibot-file-red: #c0141d;
+  --bsibot-file-red-soft: rgba(232, 34, 45, 0.12);
+  --bsibot-file-pink: #a3478f;
+  --bsibot-file-pink-soft: rgba(163, 71, 143, 0.12);
+  --bsibot-file-default: #0064c8;
+  --bsibot-file-default-soft: rgba(0, 124, 247, 0.12);
+
+  --bsibot-data-table-border: #e3e3e6;
+  --bsibot-data-table-header-text: #6b6b70;
+  --bsibot-data-table-text: #1c1c1e;
+  --bsibot-data-table-outer-border: rgba(20, 20, 20, 0);
+  --bsibot-data-table-ring: rgba(20, 20, 20, 0.1);
+
+  --bsibot-shadow-popover-ambient: transparent;
+  --bsibot-shadow-dialog: transparent;
+  --bsibot-shadow-menu: transparent;
+  --bsibot-shadow-ring: rgba(20, 20, 20, 0.04);
+  --bsibot-shadow-overlay: 0 0 0 transparent;
+  --bsibot-credit-star-fill: #9a6ad6;
+}

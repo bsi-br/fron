@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch for an BsiBot update request
+
+[Path]
+PathExists=/run/bsibot/update-stage
+PathExists=/run/bsibot/update-install
+
+[Install]
+WantedBy=paths.target

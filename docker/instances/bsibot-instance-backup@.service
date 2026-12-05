@@ -1,0 +1,8 @@
+[Unit]
+Description=Back up BsiBot instance %i
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/bsibot-docker/instances/bsibot-instance backup %i --verify
+TimeoutStartSec=6h

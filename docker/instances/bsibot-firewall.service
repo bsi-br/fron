@@ -1,0 +1,12 @@
+[Unit]
+Description=Firewall of the BsiBot Docker instances
+After=ufw.service
+Before=docker.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/opt/bsibot-docker/instances/bsibot-firewall
+
+[Install]
+WantedBy=multi-user.target docker.service

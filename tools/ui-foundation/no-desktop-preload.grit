@@ -1,0 +1,14 @@
+language js(typescript)
+
+or {
+  `window.bsibot`,
+  `window?.bsibot`,
+  `window["bsibot"]`,
+  `window?.["bsibot"]`,
+  `globalThis.bsibot`,
+  `globalThis?.bsibot`,
+  `globalThis["bsibot"]`,
+  `globalThis?.["bsibot"]`
+} as $access where {
+  register_diagnostic(span=$access, message="Shared UI must receive platform actions through props, not the desktop preload.", severity="error")
+}

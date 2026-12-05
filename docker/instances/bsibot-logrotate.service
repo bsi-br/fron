@@ -1,0 +1,6 @@
+[Unit]
+Description=Rotate the container logs of the BsiBot instances
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/logrotate --state /var/lib/logrotate/bsibot-docker.status /etc/bsibot-docker/logrotate.conf

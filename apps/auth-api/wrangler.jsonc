@@ -1,0 +1,380 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bsibot-auth-api",
+  "compatibility_date": "2026-08-18",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "src/worker-entry.ts",
+  "workers_dev": false,
+  "preview_urls": false,
+  "cache": {
+    "enabled": true,
+    "cross_version_cache": false
+  },
+  "observability": {
+    "enabled": false
+  },
+  "upload_source_maps": false,
+  "triggers": {
+    "crons": ["*/5 * * * *", "*/1 * * * *"]
+  },
+  "routes": [
+    {
+      "pattern": "bot.bsiautomacao.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "api.bsiautomacao.com.br",
+      "custom_domain": true
+    },
+    {
+      "pattern": "nearintents.bsiautomacao.com.br",
+      "custom_domain": true
+    }
+  ],
+  "secrets": {
+    "required": [
+      "EMAIL_SMTP_PASSWORD",
+      "SKILLS_ADMIN_TOKEN",
+      "SITE_REPORT_HASH_SECRET",
+      "REMOTE_TICKET_PRIVATE_JWK",
+      "REMOTE_TICKET_PUBLIC_JWKS",
+      "REMOTE_AUTH_WEBHOOK_SECRET"
+    ]
+  },
+  "vars": {
+    "AUTH_EXPOSE_DEVELOPMENT_CODE": "false",
+    "BROWSER_EXTENSION_IDS": "eggdpikcggoicfcfdpdihfkinajchpfj",
+    "EMAIL_SMTP_HOST": "mail.privateemail.com",
+    "EMAIL_SMTP_PORT": "465",
+    "EMAIL_SMTP_USERNAME": "no_reply@bsiautomacao.com.br",
+    "EMAIL_SMTP_OVERFLOW_USERNAME": "hello@bsiautomacao.com.br",
+    "EMAIL_SMTP_OVERFLOW_2_USERNAME": "signin@bsiautomacao.com.br",
+    "EMAIL_SMTP_OVERFLOW_3_USERNAME": "sign@bsiautomacao.com.br",
+    "EMAIL_FROM": "no_reply@bsiautomacao.com.br",
+    "EMAIL_REPLY_TO": "hello@bsiautomacao.com.br",
+    "EMAIL_LICENSE_REPLY_TO": "licenses@bsiautomacao.com.br",
+    "EMAIL_LICENSE_FROM": "",
+    "REMOTE_TICKET_KEY_ID": "bsibot-remote-1",
+    "REMOTE_SIGNAL_URL": "wss://signal.bsiautomacao.com.br/v1/signal",
+    "REMOTE_SIGNAL_HOMES": "a=wss://signal1.bsiautomacao.com.br/v1/signal,b=wss://signal2.bsiautomacao.com.br/v1/signal,us=wss://signal-us.bsiautomacao.com.br/v1/signal,au=wss://signal-au.bsiautomacao.com.br/v1/signal,sg=wss://signal-sg.bsiautomacao.com.br/v1/signal",
+    "REMOTE_SIGNAL_HOME_LOCATIONS": "a=60.17:24.94,b=60.17:24.94,us=37.34:-121.89,au=-33.87:151.21,sg=1.35:103.82",
+    "REMOTE_SIGNAL_HOME_COUNTRIES": "CN=us",
+    "REMOTE_AUTH_WEBHOOK_URL": "https://signal.bsiautomacao.com.br/internal/auth-events",
+    "REMOTE_AUTH_WEBHOOK_URLS": "https://signal1.bsiautomacao.com.br/internal/auth-events,https://signal2.bsiautomacao.com.br/internal/auth-events,https://signal-us.bsiautomacao.com.br/internal/auth-events,https://signal-au.bsiautomacao.com.br/internal/auth-events,https://signal-sg.bsiautomacao.com.br/internal/auth-events",
+    "SIGNAL_ENTRY_ZONE_ID": "bac5e044ba951c390229f0e93673ebd3",
+    "HOSTED_SERVERS_ENABLED": "true",
+    "HOSTED_SERVERS_ALLOWED_USER_IDS": "*",
+    "LICENSE_TRIAL_END": "2026-12-01T00:00:00Z",
+    "BILLING_COUNTRY_REQUIRED": "true",
+    "GITHUB_APP_CLIENT_ID": "Iv23liaYTZEPsIrFQcLK",
+    "FEEDBACK_WITHDRAWN_REPOSITORY": "",
+    "CF_ACCESS_TEAM_DOMAIN": "bsibot-run.cloudflareaccess.com",
+    "CF_ACCESS_ADMIN_AUD": "087700ccf63ad1cec5cdf08e7036f8be2c246d0a76ea48046392a40a5671d18a",
+    "APNS_TEAM_ID": "8A47NKRZSJ",
+    "APNS_TOPIC": "run.bsibot.mobile",
+    "HOST_STATE_MODE": "off"
+  },
+  "services": [
+    {
+      "binding": "EMAIL_RELAY",
+      "service": "bsibot-email-relay"
+    },
+    {
+      "binding": "MEDIA_GATEWAY",
+      "service": "bsibot-media-gateway"
+    }
+  ],
+  "send_email": [
+    {
+      "name": "EMAIL_FALLBACK",
+      "allowed_sender_addresses": ["no_reply@bsiautomacao.com.br"]
+    }
+  ],
+  "version_metadata": { "binding": "CF_VERSION_METADATA" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bsibot-auth",
+      "database_id": "0cf7e5c1-63ad-4089-810a-e9eb67dd863d",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "AVATARS",
+      "bucket_name": "bsibot-avatars",
+      "preview_bucket_name": "bsibot-avatars-test"
+    },
+    {
+      "binding": "SKILLS",
+      "bucket_name": "bsibot-skills",
+      "preview_bucket_name": "bsibot-skills-test"
+    },
+    {
+      "binding": "SITES",
+      "bucket_name": "bsibot-sites",
+      "preview_bucket_name": "bsibot-sites-test"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "MARKETPLACE_INGRESS_RATE_LIMITER",
+      "namespace_id": "2026082701",
+      "simple": { "limit": 300, "period": 60 }
+    },
+    {
+      "name": "MARKETPLACE_MUTATION_RATE_LIMITER",
+      "namespace_id": "2026082702",
+      "simple": { "limit": 30, "period": 60 }
+    },
+    {
+      "name": "MARKETPLACE_UPLOAD_RATE_LIMITER",
+      "namespace_id": "2026082703",
+      "simple": { "limit": 5, "period": 60 }
+    },
+    {
+      "name": "SITE_REPORT_RATE_LIMITER",
+      "namespace_id": "2026083101",
+      "simple": { "limit": 10, "period": 60 }
+    },
+    {
+      "name": "GITHUB_TOKEN_RATE_LIMITER",
+      "namespace_id": "2026092911",
+      "simple": { "limit": 30, "period": 60 }
+    },
+    {
+      "name": "LIVE_ACTIVITY_RATE_LIMITER",
+      "namespace_id": "2026092901",
+      "simple": { "limit": 300, "period": 60 }
+    },
+    {
+      "name": "FEEDBACK_RATE_LIMITER",
+      "namespace_id": "2026110801",
+      "simple": { "limit": 3, "period": 60 }
+    },
+    {
+      "name": "WATCH_TICKET_RATE_LIMITER",
+      "namespace_id": "2026112501",
+      "simple": { "limit": 30, "period": 60 }
+    }
+  ],
+  "env": {
+    "preview": {
+      "name": "bsibot-landing-preview",
+      "workers_dev": true,
+      "preview_urls": true,
+      "routes": [],
+      "triggers": {
+        "crons": []
+      },
+      "secrets": {
+        "required": []
+      },
+      "vars": {
+        "AUTH_EXPOSE_DEVELOPMENT_CODE": "false",
+        "EMAIL_SMTP_HOST": "mail.privateemail.com",
+        "EMAIL_SMTP_PORT": "465",
+        "EMAIL_SMTP_USERNAME": "no_reply@bsiautomacao.com.br",
+        "EMAIL_SMTP_OVERFLOW_USERNAME": "hello@bsiautomacao.com.br",
+        "EMAIL_SMTP_OVERFLOW_2_USERNAME": "signin@bsiautomacao.com.br",
+        "EMAIL_SMTP_OVERFLOW_3_USERNAME": "sign@bsiautomacao.com.br",
+        "EMAIL_FROM": "no_reply@bsiautomacao.com.br",
+        "EMAIL_REPLY_TO": "hello@bsiautomacao.com.br",
+        "EMAIL_LICENSE_REPLY_TO": "licenses@bsiautomacao.com.br",
+        "EMAIL_LICENSE_FROM": "",
+        "SITE_PUBLISH_ENABLED": "false",
+        "SITE_COOKIE_ISOLATION_READY": "false",
+        "REMOTE_TICKET_KEY_ID": "bsibot-remote-1",
+        "REMOTE_SIGNAL_URL": "ws://127.0.0.1:8081/v1/signal",
+        "REMOTE_SIGNAL_HOMES": "",
+        "REMOTE_AUTH_WEBHOOK_URL": "http://127.0.0.1:8081/internal/auth-events",
+        "REMOTE_AUTH_WEBHOOK_URLS": "",
+        "SIGNAL_ENTRY_ZONE_ID": "",
+        "CF_ACCESS_TEAM_DOMAIN": "",
+        "CF_ACCESS_ADMIN_AUD": "",
+        "HOST_STATE_MODE": "off"
+      },
+      "version_metadata": { "binding": "CF_VERSION_METADATA" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "bsibot-auth-test",
+          "database_id": "38f1a836-6c70-44bb-bbf3-f0bbc5b766b3",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "r2_buckets": [
+        {
+          "binding": "AVATARS",
+          "bucket_name": "bsibot-avatars-test"
+        },
+        {
+          "binding": "SKILLS",
+          "bucket_name": "bsibot-skills-test"
+        },
+        {
+          "binding": "SITES",
+          "bucket_name": "bsibot-sites-test"
+        }
+      ],
+      "ratelimits": [
+        {
+          "name": "MARKETPLACE_INGRESS_RATE_LIMITER",
+          "namespace_id": "2026082704",
+          "simple": { "limit": 300, "period": 60 }
+        },
+        {
+          "name": "MARKETPLACE_MUTATION_RATE_LIMITER",
+          "namespace_id": "2026082705",
+          "simple": { "limit": 30, "period": 60 }
+        },
+        {
+          "name": "MARKETPLACE_UPLOAD_RATE_LIMITER",
+          "namespace_id": "2026082706",
+          "simple": { "limit": 5, "period": 60 }
+        },
+        {
+          "name": "SITE_REPORT_RATE_LIMITER",
+          "namespace_id": "2026083102",
+          "simple": { "limit": 10, "period": 60 }
+        },
+        {
+          "name": "GITHUB_TOKEN_RATE_LIMITER",
+          "namespace_id": "2026092912",
+          "simple": { "limit": 30, "period": 60 }
+        },
+        {
+          "name": "LIVE_ACTIVITY_RATE_LIMITER",
+          "namespace_id": "2026092902",
+          "simple": { "limit": 300, "period": 60 }
+        },
+        {
+          "name": "FEEDBACK_RATE_LIMITER",
+          "namespace_id": "2026110802",
+          "simple": { "limit": 3, "period": 60 }
+        },
+        {
+          "name": "WATCH_TICKET_RATE_LIMITER",
+          "namespace_id": "2026112502",
+          "simple": { "limit": 30, "period": 60 }
+        }
+      ]
+    },
+    "test": {
+      "name": "bsibot-auth-api-test",
+      "workers_dev": true,
+      "preview_urls": false,
+      "routes": [],
+      "triggers": {
+        "crons": ["* * * * *"]
+      },
+      "secrets": {
+        "required": [
+          "EMAIL_SMTP_PASSWORD",
+          "SKILLS_ADMIN_TOKEN",
+          "SITE_REPORT_HASH_SECRET",
+          "REMOTE_TICKET_PRIVATE_JWK",
+          "REMOTE_TICKET_PUBLIC_JWKS",
+          "REMOTE_AUTH_WEBHOOK_SECRET"
+        ]
+      },
+      "vars": {
+        "AUTH_EXPOSE_DEVELOPMENT_CODE": "false",
+        "EMAIL_SMTP_HOST": "mail.privateemail.com",
+        "EMAIL_SMTP_PORT": "465",
+        "EMAIL_SMTP_USERNAME": "no_reply@bsiautomacao.com.br",
+        "EMAIL_SMTP_OVERFLOW_USERNAME": "hello@bsiautomacao.com.br",
+        "EMAIL_SMTP_OVERFLOW_2_USERNAME": "signin@bsiautomacao.com.br",
+        "EMAIL_SMTP_OVERFLOW_3_USERNAME": "sign@bsiautomacao.com.br",
+        "EMAIL_FROM": "no_reply@bsiautomacao.com.br",
+        "EMAIL_REPLY_TO": "hello@bsiautomacao.com.br",
+        "EMAIL_LICENSE_REPLY_TO": "licenses@bsiautomacao.com.br",
+        "EMAIL_LICENSE_FROM": "",
+        "SITE_PUBLISH_ENABLED": "false",
+        "SITE_COOKIE_ISOLATION_READY": "false",
+        "REMOTE_TICKET_KEY_ID": "bsibot-remote-1",
+        "REMOTE_SIGNAL_URL": "wss://signal.bsiautomacao.com.br/v1/signal",
+        "REMOTE_SIGNAL_HOMES": "",
+        "REMOTE_AUTH_WEBHOOK_URL": "https://signal.bsiautomacao.com.br/internal/auth-events",
+        "REMOTE_AUTH_WEBHOOK_URLS": "",
+        "SIGNAL_ENTRY_ZONE_ID": "",
+        "HOSTED_SERVERS_ENABLED": "true",
+        "CF_ACCESS_TEAM_DOMAIN": "",
+        "CF_ACCESS_ADMIN_AUD": "",
+        "GITHUB_APP_CLIENT_ID": "Iv23liaYTZEPsIrFQcLK",
+        "APNS_TEAM_ID": "8A47NKRZSJ",
+        "APNS_TOPIC": "run.bsibot.mobile",
+        "HOST_STATE_MODE": "off"
+      },
+      "durable_objects": {
+        "bindings": [{ "name": "HOST_STATE", "class_name": "HostState" }]
+      },
+      "migrations": [{ "tag": "host-state-v1", "new_sqlite_classes": ["HostState"] }],
+      "version_metadata": { "binding": "CF_VERSION_METADATA" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "bsibot-auth-test",
+          "database_id": "38f1a836-6c70-44bb-bbf3-f0bbc5b766b3",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "r2_buckets": [
+        {
+          "binding": "AVATARS",
+          "bucket_name": "bsibot-avatars-test"
+        },
+        {
+          "binding": "SKILLS",
+          "bucket_name": "bsibot-skills-test"
+        },
+        {
+          "binding": "SITES",
+          "bucket_name": "bsibot-sites-test"
+        }
+      ],
+      "ratelimits": [
+        {
+          "name": "MARKETPLACE_INGRESS_RATE_LIMITER",
+          "namespace_id": "2026082707",
+          "simple": { "limit": 300, "period": 60 }
+        },
+        {
+          "name": "MARKETPLACE_MUTATION_RATE_LIMITER",
+          "namespace_id": "2026082708",
+          "simple": { "limit": 30, "period": 60 }
+        },
+        {
+          "name": "MARKETPLACE_UPLOAD_RATE_LIMITER",
+          "namespace_id": "2026082709",
+          "simple": { "limit": 5, "period": 60 }
+        },
+        {
+          "name": "SITE_REPORT_RATE_LIMITER",
+          "namespace_id": "2026083103",
+          "simple": { "limit": 10, "period": 60 }
+        },
+        {
+          "name": "GITHUB_TOKEN_RATE_LIMITER",
+          "namespace_id": "2026092913",
+          "simple": { "limit": 30, "period": 60 }
+        },
+        {
+          "name": "LIVE_ACTIVITY_RATE_LIMITER",
+          "namespace_id": "2026092903",
+          "simple": { "limit": 300, "period": 60 }
+        },
+        {
+          "name": "FEEDBACK_RATE_LIMITER",
+          "namespace_id": "2026110803",
+          "simple": { "limit": 3, "period": 60 }
+        },
+        {
+          "name": "WATCH_TICKET_RATE_LIMITER",
+          "namespace_id": "2026112503",
+          "simple": { "limit": 30, "period": 60 }
+        }
+      ]
+    }
+  }
+}

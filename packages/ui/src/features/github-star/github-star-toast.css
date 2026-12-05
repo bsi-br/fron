@@ -1,0 +1,57 @@
+.github-star-toast-host {
+  width: var(--width);
+}
+
+.github-star-toast {
+  position: relative;
+  display: grid;
+  gap: var(--bsibot-space-2);
+  padding: var(--bsibot-space-4);
+  border-radius: var(--bsibot-radius-card);
+  background: var(--bsibot-bg-surface-raised);
+  box-shadow: 0 0 0 1px var(--bsibot-border);
+  color: var(--bsibot-text-primary);
+  font-family: var(--bsibot-font-sans);
+  font-size: var(--bsibot-text-md);
+  line-height: var(--bsibot-leading-md);
+}
+
+.github-star-toast:has(.github-star-toast-actions) {
+  padding-bottom: var(--bsibot-space-2);
+}
+
+.github-star-toast-head {
+  display: flex;
+  align-items: center;
+  gap: var(--bsibot-space-2);
+  padding-inline-end: var(--bsibot-space-1);
+}
+
+.github-star-toast-head > strong {
+  font-weight: var(--bsibot-weight-semibold);
+  text-wrap: balance;
+}
+
+.github-star-toast-mark {
+  width: var(--bsibot-icon-lg);
+  height: var(--bsibot-icon-lg);
+  flex: none;
+}
+
+.github-star-toast-star {
+  color: var(--bsibot-star-edge);
+  fill: var(--bsibot-star);
+}
+
+.github-star-toast-body {
+  margin: 0;
+  padding-inline-start: calc(var(--bsibot-icon-lg) + var(--bsibot-space-2));
+  color: var(--bsibot-text-secondary);
+  font-size: var(--bsibot-text-sm);
+  line-height: var(--bsibot-leading-sm);
+  text-wrap: pretty;
+}
+
+.github-star-toast-actions {
+  margin-top: var(--bsibot-space-1);
+}

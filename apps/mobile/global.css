@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "uniwind";
+
+@import "heroui-native/styles";
+
+@import "@bsibot/brand/tokens.css";
+@import "@bsibot/brand/tokens-native.css";
+
+@theme inline {
+  --color-sheet: var(--bsibot-bg-sheet);
+  --color-grouped: var(--bsibot-bg-grouped);
+  --color-grouped-secondary: var(--bsibot-text-grouped-secondary);
+  --color-grouped-border: var(--bsibot-border-grouped);
+  --radius-grouped: var(--bsibot-radius-grouped);
+  --color-canvas: var(--bsibot-bg-native-canvas);
+  --color-sidebar: var(--bsibot-bg-native-sidebar);
+  --color-control: var(--bsibot-bg-control);
+  --color-control-active: var(--bsibot-bg-control-active);
+  --color-raised: var(--bsibot-bg-surface-raised);
+  --color-text-secondary: var(--bsibot-text-secondary);
+  --color-text-dim: var(--bsibot-text-dim);
+  --color-accent-text: var(--bsibot-accent-text);
+  --color-success-text: var(--bsibot-success-text);
+  --color-warning-text: var(--bsibot-warning-text);
+  --color-danger-text: var(--bsibot-danger-text);
+  --color-brand-logo: var(--bsibot-logo-production);
+  --color-action: var(--bsibot-action);
+  --color-action-foreground: var(--bsibot-action-foreground);
+  --color-drawer-scrim: var(--bsibot-drawer-scrim);
+  --color-scroll-edge-overlay: var(--bsibot-scroll-edge-overlay);
+
+  --text-display: 2rem;
+  --text-display--line-height: 2.375rem;
+  --text-title: 1.375rem;
+  --text-title--line-height: 1.75rem;
+  --text-heading: 1.5rem;
+  --text-heading--line-height: 1.875rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5rem;
+  --text-label: 0.8125rem;
+  --text-label--line-height: 1.125rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+
+  --tracking-bsibot-tight: var(--bsibot-tracking-tight);
+  --tracking-bsibot-wide: var(--bsibot-tracking-wide);
+}
+
+@theme static {
+  --color-accent-hover: color-mix(in oklab, var(--bsibot-action) 90%, var(--bsibot-action-foreground) 10%);
+}
+
+@layer components {
+  .button__root--variant-primary {
+    background-color: var(--color-action);
+  }
+
+  .button__label--variant-primary {
+    color: var(--color-action-foreground);
+  }
+}
+
+@layer theme {
+  :root {
+    color-scheme: light dark;
+
+    @variant dark {
+      --background: var(--bsibot-bg-native-canvas);
+      --overlay: var(--bsibot-bg-surface-raised);
+    }
+
+    --foreground: var(--bsibot-text-primary);
+    --surface: var(--bsibot-bg-surface);
+    --surface-foreground: var(--bsibot-text-primary);
+    --surface-secondary: var(--bsibot-bg-control);
+    --surface-secondary-foreground: var(--bsibot-text-primary);
+    --surface-tertiary: var(--bsibot-bg-surface-raised);
+    --surface-tertiary-foreground: var(--bsibot-text-primary);
+    --overlay-foreground: var(--bsibot-text-primary);
+    --backdrop: var(--bsibot-bg-overlay);
+    --muted: var(--bsibot-text-muted);
+    --default: var(--bsibot-bg-control);
+    --default-foreground: var(--bsibot-text-primary);
+    --accent: var(--bsibot-accent);
+    --accent-foreground: var(--bsibot-text-on-accent);
+    --success: var(--bsibot-success);
+    --success-foreground: var(--bsibot-text-on-status);
+    --warning: var(--bsibot-warning);
+    --warning-foreground: var(--bsibot-text-on-status);
+    --danger: var(--bsibot-danger);
+    --danger-foreground: var(--bsibot-text-on-accent);
+    --border: var(--bsibot-border);
+    --separator: var(--bsibot-border-strong);
+    --focus: var(--bsibot-accent);
+    --link: var(--bsibot-accent-text);
+    --field-background: var(--bsibot-bg-control);
+    --field-foreground: var(--bsibot-text-primary);
+    --field-placeholder: var(--bsibot-text-muted);
+    --field-border: var(--bsibot-border-strong);
+
+    --radius: 0.25rem;
+    --field-radius: 0.75rem;
+    --surface-shadow: var(--bsibot-shadow-card);
+    --overlay-shadow: var(--bsibot-shadow-overlay);
+    --field-shadow: 0 0 0 0 transparent inset;
+  }
+}
+
+@media ios {
+  :root {
+    --font-sans: Inter;
+    --font-normal: Inter;
+    --font-medium: Inter;
+    --font-semibold: Inter;
+    --font-bold: Inter;
+    --font-mono: ui-monospace;
+  }
+}
+
+@media android {
+  :root {
+    --font-sans: Inter;
+    --font-normal: Inter;
+    --font-medium: Inter;
+    --font-semibold: Inter;
+    --font-bold: Inter;
+    --font-mono: monospace;
+  }
+}
