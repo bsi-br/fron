@@ -160,7 +160,7 @@ Rollback restores the old one-session limit. It does not reverse D1 migrations o
 
 ## Second Signal machine
 
-The machine `signal2.bsiautomacao.com.br` (`203.0.113.10`, ssh as `root`) runs a second copy of Signal,
+The machine `signal2.bsiautomacao.com.br` (`203.0.113.10`) runs a second copy of Signal,
 coturn and Nginx in the Compose project `bsibot-remote`, next to an IOTA validator. Since 2026-10-31
 (#4309) both machines hold rooms (see [Two active Signal machines](#two-active-signal-machines)):
 `sui-alexandria` is home `a` (`signal1.bsiautomacao.com.br`) and this machine is home `b`. The entry name
@@ -299,9 +299,9 @@ home like `a` and `b`, but it never holds the entry while `a` or `b` answers.
 
 | Home | Machine | Address | Names | Place |
 | --- | --- | --- | --- | --- |
-| `us` | `bsibot-signal-us` (Leaseweb VPS 12728289, SFO-12, same reference) | `198.51.100.10` | `signal-us`, `turn-us` | San Jose |
-| `au` | `bsibot-signal-au` (Leaseweb VPS 12728295, SYD-12, same reference) | `198.51.100.11` | `signal-au`, `turn-au` | Sydney |
-| `sg` | `bsibot-signal-sg` (Leaseweb VPS 12731038, `ap-southeast-1`, same reference) | `198.51.100.12` | `signal-sg`, `turn-sg` | Singapore |
+| `us` | `bsibot-signal-us` (Leaseweb VPS, SFO-12, same reference) | `198.51.100.10` | `signal-us`, `turn-us` | San Jose |
+| `au` | `bsibot-signal-au` (Leaseweb VPS, SYD-12, same reference) | `198.51.100.11` | `signal-au`, `turn-au` | Sydney |
+| `sg` | `bsibot-signal-sg` (Leaseweb VPS, `ap-southeast-1`, same reference) | `198.51.100.12` | `signal-sg`, `turn-sg` | Singapore |
 
 The AU plan has a 5 TB monthly traffic pack, and the US and SG plans have 30 TB. Only the outgoing
 traffic counts against it: Leaseweb bills a VPS on its outgoing traffic only, and calculates the
