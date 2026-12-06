@@ -33,7 +33,7 @@ const architecture = process.arch === "arm64" ? "arm64" : process.arch === "x64"
 if (!architecture) throw new Error(`BsiBot does not ship for macOS ${process.arch}.`);
 const machOArchitecture = architecture === "arm64" ? "arm64" : "x86_64";
 const appPath = resolve(
-  process.argv[2] ?? (architecture === "arm64" ? "dist/mac-arm64/BsiBot.app" : "dist/mac/BsiBot.app"),
+  process.argv[2] ?? (architecture === "arm64" ? "dist/mac-arm64/FronBot.app" : "dist/mac/FronBot.app"),
 );
 const contentsPath = resolve(appPath, "Contents");
 const executablePath = resolve(contentsPath, "MacOS/BsiBot");

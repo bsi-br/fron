@@ -705,7 +705,7 @@ O BsiBot não aceita contribuições de fora da organização. Consulte [CONTRIB
 
 ## Licença e atribuições
 
-Copyright 2026 Synthetify Labs spółka z ograniczoną odpowiedzialnością.
+Copyright 2026 BSI Sistemas de Automação spółka z ograniczoną odpowiedzialnością.
 
 Licenciado sob a [PolyForm Noncommercial License 1.0.0](LICENSE). Você pode usar, modificar e
 distribuir o código para fins não comerciais permitidos. O uso comercial exige uma licença separada

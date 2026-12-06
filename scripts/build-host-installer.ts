@@ -48,10 +48,10 @@ async function build(): Promise<void> {
     await command("/usr/libexec/PlistBuddy", [
       "-c",
       "Print CFBundleShortVersionString",
-      "dist/mac-arm64/BsiBot.app/Contents/Info.plist",
+      "dist/mac-arm64/FronBot.app/Contents/Info.plist",
     ])
   ).trim();
-  if (appVersion !== version) throw new Error("BsiBot.app and Host package versions differ.");
+  if (appVersion !== version) throw new Error("FronBot.app and Host package versions differ.");
   const temp = await mkdtemp(join(tmpdir(), "bsibot-host-build-"));
   const payload = join(temp, "payload");
   const installerScripts = join(temp, "scripts");

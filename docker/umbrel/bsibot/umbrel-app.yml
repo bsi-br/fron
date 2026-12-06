@@ -31,7 +31,7 @@ description: >-
   - **Teams** - Invite members to the server and work with the same agents.
 releaseNotes: ""
 
-developer: Synthetify Labs
+developer: BSI Sistemas de Automação
 website: https://bot.bsiautomacao.com.br
 dependencies: []
 repo: https://github.com/bsi-br/bsiBot
@@ -44,5 +44,5 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 
-submitter: Synthetify Labs
+submitter: BSI Sistemas de Automação
 submission: ""

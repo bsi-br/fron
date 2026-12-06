@@ -510,7 +510,7 @@ export const messages = {
   "sitePage.site.footer.localModels": "Ollama i LM Studio",
   "sitePage.site.footer.allProviders": "Wszyscy dostawcy",
   "sitePage.site.footer.bestApps": "Najlepsze aplikacje z agentami AI",
-  "sitePage.site.footer.rights": "© {year} Synthetify Labs, wszelkie prawa zastrzeżone.",
+  "sitePage.site.footer.rights": "© {year} BSI Sistemas de Automação, wszelkie prawa zastrzeżone.",
   "sitePage.site.footer.available": "Dostępne na macOS, Windows, Linux, iOS i Androida",
   "sitePage.site.footer.made": "Zrobione z {love} w Polsce",
   "sitePage.site.footer.love": "miłością",

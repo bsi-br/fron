@@ -512,8 +512,8 @@ export const messages = {
   "sitePage.site.footer.localModels": "Ollama y LM Studio",
   "sitePage.site.footer.allProviders": "Todos los proveedores",
   "sitePage.site.footer.bestApps": "Mejores apps de agentes de IA",
-  "sitePage.site.footer.rights": "© {year} Synthetify Labs. Todos los derechos reservados.",
+  "sitePage.site.footer.rights": "© {year} BSI Sistemas de Automação. Todos los derechos reservados.",
   "sitePage.site.footer.available": "Disponible para macOS, Windows, Linux, iOS y Android",
-  "sitePage.site.footer.made": "Hecho con {love} en Polonia",
+  "sitePage.site.footer.made": "Hecho con {love} en Brasil",
   "sitePage.site.footer.love": "amor",
 } as const satisfies PartialTranslation<typeof source>;

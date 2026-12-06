@@ -283,7 +283,7 @@ export function Terms() {
         Comercial do FronBot, um documento separado.
       </p>
       <p>
-        O FronBot é baseado em software com direitos autorais de 2026 da Synthetify Labs spółka z ograniczoną
+        O FronBot é baseado em software com direitos autorais de 2026 da BSI Sistemas de Automação spółka z ograniczoną
         odpowiedzialnością, distribuído sob a <a href="/license">PolyForm Noncommercial License 1.0.0</a>. Os direitos
         sobre o software original pertencem à sua titular, e os componentes de terceiros permanecem sujeitos às
         respectivas licenças.

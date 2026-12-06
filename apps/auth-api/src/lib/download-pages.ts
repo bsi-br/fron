@@ -157,7 +157,7 @@ export const DOWNLOAD_PAGES: Record<DownloadPagePlatform, DownloadPageContent> =
     specs: [
       { label: "Sistema", value: "macOS 13 Ventura ou posterior" },
       { label: "Processador", value: "Apple silicon ou Intel" },
-      { label: "Arquivo", value: "DMG, autenticado pela Apple" },
+      { label: "Arquivo", value: "DMG, sem assinatura da Apple" },
       UPDATES_SPEC,
     ],
     installSteps: [
@@ -166,7 +166,7 @@ export const DOWNLOAD_PAGES: Record<DownloadPagePlatform, DownloadPageContent> =
       },
       { text: "Abra o DMG e arraste o FronBot para a pasta Aplicativos." },
       {
-        text: "Abra o FronBot na pasta Aplicativos. O app é assinado pelo desenvolvedor e autenticado pela Apple, por isso o macOS pede apenas uma vez que você confirme que quer abrir um app baixado da internet.",
+        text: "Abra o FronBot na pasta Aplicativos. Esta versão ainda não é assinada nem autenticada pela Apple, por isso o macOS bloqueia a primeira abertura. Em Ajustes do Sistema, Privacidade e Segurança, selecione Abrir Mesmo Assim.",
       },
       CONNECT_STEP,
     ],
@@ -212,7 +212,7 @@ export const DOWNLOAD_PAGES: Record<DownloadPagePlatform, DownloadPageContent> =
     installSteps: [
       { text: "Baixe o instalador." },
       {
-        text: "Execute o instalador. Em uma versão recém-lançada, o Windows pode mostrar “O Windows protegeu o computador”. Selecione Mais informações, confirme que o editor é SYNTHETIFY LABS e selecione Executar assim mesmo.",
+        text: "Execute o instalador. Em uma versão recém-lançada, o Windows pode mostrar “O Windows protegeu o computador”. Selecione Mais informações e depois selecione Executar assim mesmo.",
       },
       { text: "O instalador instala o FronBot para o seu usuário e o abre. Depois, abra-o pelo menu Iniciar." },
       CONNECT_STEP,
@@ -222,14 +222,14 @@ export const DOWNLOAD_PAGES: Record<DownloadPagePlatform, DownloadPageContent> =
       UPDATES_NOTE,
       NETWORK_NOTE,
       "Ainda não há versão para Windows em Arm.",
-      "Para verificar o instalador antes de executá-lo, compare o checksum dele com o da versão publicada no GitHub ou verifique o atestado de build do GitHub.",
+      "Para verificar o instalador antes de executá-lo, compare o checksum dele com o da versão publicada no GitHub.",
     ],
     faq: [
       { question: "Qual licença se aplica ao FronBot?", answer: LICENSE_ANSWER },
       {
         question: "Por que o Windows exibe um aviso sobre o instalador?",
         answer:
-          "O instalador tem assinatura de código da SYNTHETIFY LABS, mas o SmartScreen pode emitir um aviso sobre uma versão nova até que pessoas suficientes a baixem. Selecione Mais informações, confirme que o editor é SYNTHETIFY LABS e selecione Executar assim mesmo. O código-fonte e os builds de todas as versões são públicos no GitHub, onde você pode verificar o checksum e o atestado de build.",
+          "Esta versão do instalador ainda não tem assinatura de código, por isso o Windows mostra um aviso. Baixe-o somente das releases do FronBot no GitHub, selecione Mais informações e depois Executar assim mesmo. O código-fonte é público no GitHub.",
       },
       providersQuestion("no Windows"),
     ],

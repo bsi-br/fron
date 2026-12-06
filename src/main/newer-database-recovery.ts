@@ -23,7 +23,7 @@ import { listSiblingBsiBotInstances } from "./update-sibling-instances";
 const logger = createBsiBotLogger("update");
 const STALLED_INSTALL_DIALOG_MS = 10 * 60_000;
 const GUIDE_URL =
-  "https://github.com/bsi-br/bsiBot/blob/main/docs/TROUBLESHOOTING.md#bsibot-says-a-newer-version-saved-your-data";
+  "https://github.com/bsi-br/fron/blob/main/docs/TROUBLESHOOTING.md#bsibot-says-a-newer-version-saved-your-data";
 
 interface NewerDatabaseRecoveryOptions {
   window: BrowserWindow | null;

@@ -112,7 +112,6 @@ export const FOOTER_COLUMNS: readonly FooterColumn[] = [
       ...(COMMERCIAL_OFFERS_ENABLED ? [{ label: { text: "pricing" }, external: false, to: "/pricing" } as const] : []),
       { label: { text: "contact" }, external: false, to: "/contact" },
       { label: { text: "brand" }, external: false, to: "/brand" },
-      { label: { text: "sourceCode" }, external: true, href: BSIBOT_LINKS.repository },
       { label: { text: "license" }, external: false, to: "/license" },
       { label: { text: "privacy" }, external: false, to: "/privacy-policy" },
       { label: { text: "terms" }, external: false, to: "/terms" },

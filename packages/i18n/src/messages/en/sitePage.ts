@@ -525,8 +525,8 @@ export const messages = defineMessages("sitePage", {
   "sitePage.site.footer.localModels": "Ollama and LM Studio",
   "sitePage.site.footer.allProviders": "All providers",
   "sitePage.site.footer.bestApps": "Best AI agent apps",
-  "sitePage.site.footer.rights": "© {year} Synthetify Labs, All rights reserved.",
+  "sitePage.site.footer.rights": "© {year} BSI Sistemas de Automação, All rights reserved.",
   "sitePage.site.footer.available": "Available for macOS, Windows, Linux, iOS and Android",
-  "sitePage.site.footer.made": "Made with {love} in Poland",
+  "sitePage.site.footer.made": "Made with {love} in Brazil",
   "sitePage.site.footer.love": "love",
 });

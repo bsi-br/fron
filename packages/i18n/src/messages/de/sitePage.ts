@@ -517,7 +517,7 @@ export const messages = {
   "sitePage.site.footer.localModels": "Ollama und LM Studio",
   "sitePage.site.footer.allProviders": "Alle Anbieter",
   "sitePage.site.footer.bestApps": "Die besten KI-Agenten-Apps",
-  "sitePage.site.footer.rights": "© {year} Synthetify Labs. Alle Rechte vorbehalten.",
+  "sitePage.site.footer.rights": "© {year} BSI Sistemas de Automação. Alle Rechte vorbehalten.",
   "sitePage.site.footer.available": "Verfügbar für macOS, Windows, Linux, iOS und Android",
   "sitePage.site.footer.made": "Mit {love} in Polen gemacht",
   "sitePage.site.footer.love": "Liebe",

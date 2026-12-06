@@ -13,8 +13,9 @@ export function CommercialLicense() {
         Term.
       </p>
       <p>
-        1.2 "Licensor" means Synthetify Labs spółka z ograniczoną odpowiedzialnością, with its registered office at
-        Trzebunia 513, 32-438 Trzebunia, Poland, registered in the National Court Register under KRS number 0000895882.
+        1.2 "Licensor" means BSI Sistemas de Automação spółka z ograniczoną odpowiedzialnością, with its registered
+        office at Trzebunia 513, 32-438 Trzebunia, Poland, registered in the National Court Register under KRS number
+        0000895882.
       </p>
       <p>1.3 "Licensee" means the legal entity or individual identified in the Order.</p>
       <p>

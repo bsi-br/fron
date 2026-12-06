@@ -1,8 +1,8 @@
 appId: app.bsibot.desktop
-productName: BsiBot
-copyright: Copyright © 2026 Synthetify Labs spółka z ograniczoną odpowiedzialnością
+productName: FronBot
+copyright: Copyright © 2026 BSI Sistemas de Automação spółka z ograniczoną odpowiedzialnością. Modifications © 2026 BSI Becker Sistemas de Informática
 protocols:
-  - name: BsiBot invitations
+  - name: FronBot invitations
     schemes:
       - bsibot
 asar: true
@@ -21,7 +21,7 @@ electronFuses:
 publish:
   provider: github
   owner: bsi-br
-  repo: bsiBot
+  repo: fron
 files:
   - out/**/*
   - package.json
@@ -115,16 +115,16 @@ mac:
   extendInfo:
     CFBundleIconName: Icon
     ElectronTeamID: ZTRDTUL87R
-    NSMicrophoneUsageDescription: BsiBot uses the microphone to transcribe voice prompts locally on this Mac.
-    NSLocationUsageDescription: BsiBot shares the location of this Mac with a page in the BsiBot browser only when you allow it.
-    NSLocationWhenInUseUsageDescription: BsiBot shares the location of this Mac with a page in the BsiBot browser only when you allow it.
-    NSScreenCaptureUsageDescription: BsiBot captures the screen so an agent can see the app windows you ask it to control.
-    NSAppleEventsUsageDescription: BsiBot sends Automation events so an agent can control the apps you ask it to control.
-    NSCalendarsFullAccessUsageDescription: BsiBot lets the commands that an agent runs read and change your calendar events.
-    NSCalendarsWriteOnlyAccessUsageDescription: BsiBot lets the commands that an agent runs add events to your calendars.
-    NSCalendarsUsageDescription: BsiBot lets the commands that an agent runs use your calendars.
-    NSRemindersFullAccessUsageDescription: BsiBot lets the commands that an agent runs read and change your reminders.
-    NSRemindersUsageDescription: BsiBot lets the commands that an agent runs use your reminders.
+    NSMicrophoneUsageDescription: FronBot uses the microphone to transcribe voice prompts locally on this Mac.
+    NSLocationUsageDescription: FronBot shares the location of this Mac with a page in the FronBot browser only when you allow it.
+    NSLocationWhenInUseUsageDescription: FronBot shares the location of this Mac with a page in the FronBot browser only when you allow it.
+    NSScreenCaptureUsageDescription: FronBot captures the screen so an agent can see the app windows you ask it to control.
+    NSAppleEventsUsageDescription: FronBot sends Automation events so an agent can control the apps you ask it to control.
+    NSCalendarsFullAccessUsageDescription: FronBot lets the commands that an agent runs read and change your calendar events.
+    NSCalendarsWriteOnlyAccessUsageDescription: FronBot lets the commands that an agent runs add events to your calendars.
+    NSCalendarsUsageDescription: FronBot lets the commands that an agent runs use your calendars.
+    NSRemindersFullAccessUsageDescription: FronBot lets the commands that an agent runs read and change your reminders.
+    NSRemindersUsageDescription: FronBot lets the commands that an agent runs use your reminders.
     NSUserActivityTypes:
       - NSUserActivityTypeBrowsingWeb
   target:

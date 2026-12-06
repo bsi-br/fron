@@ -239,13 +239,13 @@ async function newArtifact(): Promise<string> {
 }
 
 const macApplications = join(root, "Applications");
-const macBundle = join(macApplications, "BsiBot.app");
+const macBundle = join(macApplications, "FronBot.app");
 const windowsFolder = join(process.env.LOCALAPPDATA ?? "", "Programs", "BsiBot");
 const linuxAppImage = "/opt/BsiBot/BsiBot.AppImage";
 
 function executablePath(): string {
   if (target === "macos") return join(macBundle, "Contents", "MacOS", "BsiBot");
-  if (target === "windows") return join(windowsFolder, "BsiBot.exe");
+  if (target === "windows") return join(windowsFolder, "FronBot.exe");
   return linuxAppImage;
 }
 
@@ -287,7 +287,7 @@ async function installPrevious(artifact: string): Promise<void> {
     check(!existsSync(executablePath()), `${windowsFolder} already has BsiBot. Use a computer with no BsiBot.`);
     const exitCode = await runInstaller(artifact, "/S");
     check(exitCode === 0, `The installer of the previous release exited with code ${exitCode}.`);
-    check(existsSync(executablePath()), "The installer of the previous release did not install BsiBot.exe.");
+    check(existsSync(executablePath()), "The installer of the previous release did not install FronBot.exe.");
     return;
   }
   await access("/opt/BsiBot", constants.W_OK).catch(() => {
@@ -304,7 +304,7 @@ async function installNew(artifact: string): Promise<void> {
     await mkdir(staging);
     extractMacZip(artifact, staging);
     await rm(macBundle, { recursive: true, force: true });
-    await rename(join(staging, "BsiBot.app"), macBundle);
+    await rename(join(staging, "FronBot.app"), macBundle);
     verifyMacSignature();
     return;
   }
