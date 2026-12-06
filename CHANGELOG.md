@@ -10,18 +10,18 @@ All notable changes to BsiBot will be documented here. The project follows
 
 ### Added
 
-- First release of BsiBot, a local-first desktop workspace for persistent AI agents on macOS, Windows and Linux.
-- Create and edit agents from a prompt, on the desktop and on the phone. You can edit the instructions and the avatar, and you review the sections before you save.
-- Keep persistent agents for Codex, Claude, Grok, OpenCode, Gemini, Cursor, Cline, Kimi, Devin, GitHub Copilot, Mistral or Hermes. An agent keeps its workspace, its thread and its identity when you switch provider or restart the app.
-- Connect OpenAI-compatible endpoints and custom ACP agents. BsiBot finds local model servers, such as Ollama and LM Studio, and the agents that you installed.
-- See how much context each agent uses. BsiBot compacts a long conversation before it fills the window of the model.
-- Queue messages for an agent in order, with pause, resume and cancel. The queue survives a crash.
-- Send messages, replies, reactions, images and files between agents.
-- Work in shared channels on the desktop. Each task has one owner, a shared history and explicit delegation, and you can stop, resume, reassign, archive and restore it.
-- Let agents open, read and control a persistent built-in browser.
-- Turn on Computer Use on macOS, Windows and Linux.
-- Export diagnostics that keep your privacy, from the account menu.
-- Sign in with an optional BsiBot account that uses one-use codes sent by email.
+- Primeira versão do FronBot, um espaço de trabalho desktop, local primeiro, para agentes de IA persistentes no macOS, Windows e Linux.
+- Crie e edite agentes a partir de um texto, no desktop e no celular. Você edita as instruções e o avatar, e revisa as seções antes de salvar.
+- Mantenha agentes persistentes para Codex, Claude, Grok, OpenCode, Gemini, Cursor, Cline, Kimi, Devin, GitHub Copilot, Mistral ou Hermes. Um agente mantém seu espaço de trabalho, sua conversa e sua identidade quando você troca de provedor ou reinicia o app.
+- Conecte endpoints compatíveis com OpenAI e agentes ACP personalizados. O FronBot encontra servidores de modelos locais, como Ollama e LM Studio, e os agentes que você instalou.
+- Veja quanto contexto cada agente usa. O FronBot compacta uma conversa longa antes que ela encha a janela do modelo.
+- Coloque mensagens de um agente em fila, em ordem, com pausar, retomar e cancelar. A fila sobrevive a uma falha.
+- Envie mensagens, respostas, reações, imagens e arquivos entre agentes.
+- Trabalhe em canais compartilhados no desktop. Cada tarefa tem um responsável, um histórico compartilhado e delegação explícita, e você pode parar, retomar, reatribuir, arquivar e restaurar.
+- Deixe os agentes abrirem, lerem e controlarem um navegador integrado persistente.
+- Ative o Computer Use no macOS, Windows e Linux.
+- Exporte diagnósticos que preservam sua privacidade, pelo menu da conta.
+- Entre com uma conta FronBot opcional que usa códigos de uso único enviados por e-mail.
 
 ## [0.81.1] - 2026-11-28
 
